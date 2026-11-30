@@ -1,6 +1,6 @@
 {
  "_note": "fetch-csop.mjs 가 자동 생성한다(§23.6). 손으로 고쳐도 다음 실행에서 덮어써진다. 일별 히스토리는 data/csop-daily.json 에 쌓인다.",
- "asOf": "20261127",
+ "asOf": "20261130",
  "scrapedAt": "2026-11-30",
  "source": "https://website-api.csopasset.com/cmsApi/NAV/product",
  "products": [
@@ -11,12 +11,12 @@
    "underlying": "000660",
    "lev": 2,
    "listingDate": "20251016",
-   "totalNavUsd": 2242933988.76,
-   "outstandingUnits": 1353500000,
-   "navPerUnitUsd": 1.6571,
-   "navPerUnitHkd": 12.9726,
-   "closeHkd": 12.85,
-   "notionalUsd": 4419113999.55
+   "totalNavUsd": 2706187778.67,
+   "outstandingUnits": 1334500000,
+   "navPerUnitUsd": 2.0279,
+   "navPerUnitHkd": 15.8777,
+   "closeHkd": 15.81,
+   "notionalUsd": 5305653190.74
   },
   {
    "ticker": "7747",
@@ -24,12 +24,12 @@
    "name": "CSOP Samsung Electronics Daily Max (2x) Leveraged Product",
    "underlying": "005930",
    "lev": 2,
-   "totalNavUsd": 341335784.34,
+   "totalNavUsd": 389073094.86,
    "outstandingUnits": 89000000,
-   "navPerUnitUsd": 3.8352,
-   "navPerUnitHkd": 30.0239,
-   "closeHkd": 29.7,
-   "notionalUsd": 684190400.92
+   "navPerUnitUsd": 4.3716,
+   "navPerUnitHkd": 34.2281,
+   "closeHkd": 33.56,
+   "notionalUsd": 762860297.15
   },
   {
    "ticker": "7347",
@@ -37,12 +37,12 @@
    "name": "CSOP Samsung Electronics Daily Max (-2x) Inverse Product",
    "underlying": "005930",
    "lev": -2,
-   "totalNavUsd": 18356852.9,
+   "totalNavUsd": 15752271.98,
    "outstandingUnits": 26300000,
-   "navPerUnitUsd": 0.698,
-   "navPerUnitHkd": 5.4643,
-   "closeHkd": 5.525,
-   "notionalUsd": -36751068.14
+   "navPerUnitUsd": 0.5989,
+   "navPerUnitHkd": 4.6892,
+   "closeHkd": 4.812,
+   "notionalUsd": -31628661.37
   }
  ]
 }

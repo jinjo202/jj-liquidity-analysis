@@ -1,7 +1,7 @@
 {
   "ranOn": "2026-11-30",
   "ranBy": "github-actions",
-  "runUrl": "https://github.com/jinjo202/jj-liquidity-analysis/actions/runs/46353135964",
+  "runUrl": "https://github.com/jinjo202/jj-liquidity-analysis/actions/runs/46537059437",
   "failedStage": null,
   "selfcheck": "passed",
   "fetchErrors": "kofia lending stockflows",
@@ -20,24 +20,24 @@
     "c2026"
   ],
   "singleStockEtfUnits": {
-    "date": "20261130",
-    "unitsMillion": 651,
+    "date": "20261201",
+    "unitsMillion": 637,
     "verdict": "building",
     "changePct": {
-      "d1": 3.1,
-      "d5": 3.4,
-      "d10": 4.3
+      "d1": -2.2,
+      "d5": 1.1,
+      "d10": 2.9
     },
     "peak": {
       "date": "20260804",
       "unitsMillion": 843,
-      "fromPeakPct": -22.8,
-      "tradingDaysSince": 79
+      "fromPeakPct": -24.5,
+      "tradingDaysSince": 80
     },
-    "consecutiveDownDays": 0
+    "consecutiveDownDays": 1
   },
   "verdict": {
-    "asOf": "20261130",
+    "asOf": "20261201",
     "stance": "clearing",
     "stanceLabel": "정리 우위",
     "score": 8,
@@ -67,7 +67,7 @@
     },
     "alerts": [
       "시장별 되돌림 진행도 코스피 17% / 코스닥 95%",
-      "단일종목 레버리지 좌수 651백만좌"
+      "단일종목 레버리지 좌수 637백만좌"
     ]
   },
   "note": "자동 갱신 상태 확인용. ranOn 이 며칠째 그대로면 워크플로가 멈춘 것이다. singleStockEtfUnits.verdict 가 rolling 으로 바뀌면 레버리지 ETF 환매가 실제로 시작된 것이다."
