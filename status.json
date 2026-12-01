@@ -1,9 +1,9 @@
 {
-  "ranOn": "2026-11-30",
+  "ranOn": "2026-12-01",
   "ranBy": "github-actions",
-  "runUrl": "https://github.com/jinjo202/jj-liquidity-analysis/actions/runs/46537059437",
-  "failedStage": null,
-  "selfcheck": "passed",
+  "runUrl": "https://github.com/jinjo202/jj-liquidity-analysis/actions/runs/46641770609",
+  "failedStage": "selfcheck",
+  "selfcheck": "not reached",
   "fetchErrors": "kofia lending stockflows",
   "lendingError": "LENDING_FAIL fetch failed",
   "dataThrough": {
