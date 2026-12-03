@@ -1,7 +1,7 @@
 {
   "ranOn": "2026-12-03",
   "ranBy": "github-actions",
-  "runUrl": "https://github.com/jinjo202/jj-liquidity-analysis/actions/runs/47108568130",
+  "runUrl": "https://github.com/jinjo202/jj-liquidity-analysis/actions/runs/47214995772",
   "failedStage": null,
   "selfcheck": "passed",
   "fetchErrors": "kofia lending stockflows",
@@ -20,24 +20,24 @@
     "c2026"
   ],
   "singleStockEtfUnits": {
-    "date": "20261203",
-    "unitsMillion": 628,
+    "date": "20261204",
+    "unitsMillion": 618,
     "verdict": "rolling",
     "changePct": {
-      "d1": -0.9,
-      "d5": -1.5,
-      "d10": 1.3
+      "d1": -1.5,
+      "d5": -2.1,
+      "d10": -1.1
     },
     "peak": {
       "date": "20260804",
       "unitsMillion": 843,
-      "fromPeakPct": -25.5,
-      "tradingDaysSince": 82
+      "fromPeakPct": -26.7,
+      "tradingDaysSince": 83
     },
-    "consecutiveDownDays": 3
+    "consecutiveDownDays": 4
   },
   "verdict": {
-    "asOf": "20261203",
+    "asOf": "20261204",
     "stance": "clearing",
     "stanceLabel": "정리 우위",
     "score": 9,

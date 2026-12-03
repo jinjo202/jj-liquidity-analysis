@@ -2376,6 +2376,16 @@
      "closeHkd": 17.18,
      "notionalUsd": 5196181421.09,
      "deemedNavUsd": 2600624859.59
+    },
+    {
+     "d": "20261203",
+     "units": 1173000000,
+     "totalNavUsd": 2791729039.82,
+     "navPerUnitUsd": 2.38,
+     "navPerUnitHkd": 18.644,
+     "closeHkd": 18.49,
+     "notionalUsd": 5335065527.95,
+     "deemedNavUsd": 2672356674.57
     }
    ]
   },
@@ -4755,6 +4765,16 @@
      "closeHkd": 35.16,
      "notionalUsd": 761318533.72,
      "deemedNavUsd": 381036387.89
+    },
+    {
+     "d": "20261203",
+     "units": 84000000,
+     "totalNavUsd": 402691435.24,
+     "navPerUnitUsd": 4.7939,
+     "navPerUnitHkd": 37.5535,
+     "closeHkd": 37.22,
+     "notionalUsd": 804536263.32,
+     "deemedNavUsd": 402400082.84
     }
    ]
   },
@@ -7134,6 +7154,16 @@
      "closeHkd": 4.592,
      "notionalUsd": -40778427.53,
      "deemedNavUsd": 20417264.69
+    },
+    {
+     "d": "20261203",
+     "units": 35300000,
+     "totalNavUsd": 19255542.04,
+     "navPerUnitUsd": 0.5455,
+     "navPerUnitHkd": 4.2732,
+     "closeHkd": 4.288,
+     "notionalUsd": -47192691.41,
+     "deemedNavUsd": 23620493.95
     }
    ]
   }
@@ -8264,7 +8294,7 @@
   },
   {
    "d": "20261203",
-   "krw": 1321.9
+   "krw": 1321
   }
  ]
 }
