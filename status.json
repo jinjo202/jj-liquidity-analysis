@@ -1,7 +1,7 @@
 {
   "ranOn": "2026-12-08",
   "ranBy": "github-actions",
-  "runUrl": "https://github.com/jinjo202/jj-liquidity-analysis/actions/runs/48019614158",
+  "runUrl": "https://github.com/jinjo202/jj-liquidity-analysis/actions/runs/48171247690",
   "failedStage": null,
   "selfcheck": "passed",
   "fetchErrors": "kofia lending stockflows",
@@ -20,21 +20,21 @@
     "c2026"
   ],
   "singleStockEtfUnits": {
-    "date": "20261208",
-    "unitsMillion": 613,
+    "date": "20261209",
+    "unitsMillion": 220,
     "verdict": "rolling",
     "changePct": {
-      "d1": -0.1,
-      "d5": -3.8,
-      "d10": -2.7
+      "d1": -64.1,
+      "d5": -65.3,
+      "d10": -65.3
     },
     "peak": {
       "date": "20260804",
       "unitsMillion": 843,
-      "fromPeakPct": -27.4,
-      "tradingDaysSince": 85
+      "fromPeakPct": -73.9,
+      "tradingDaysSince": 86
     },
-    "consecutiveDownDays": 6
+    "consecutiveDownDays": 7
   },
   "verdict": {
     "asOf": "20261208",
