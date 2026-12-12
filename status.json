@@ -1,7 +1,7 @@
 {
-  "ranOn": "2026-12-11",
+  "ranOn": "2026-12-12",
   "ranBy": "github-actions",
-  "runUrl": "https://github.com/jinjo202/jj-liquidity-analysis/actions/runs/48780145917",
+  "runUrl": "https://github.com/jinjo202/jj-liquidity-analysis/actions/runs/48925564097",
   "failedStage": null,
   "selfcheck": "passed",
   "fetchErrors": "kofia lending stockflows",
