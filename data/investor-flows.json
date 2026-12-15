@@ -2,7 +2,7 @@
  "meta": {
   "source": "네이버 모바일 m.stock.naver.com/api/stock/{code}/trend (individualPureBuyQuant). 최근 20거래일만 오므로 매일 받아 누적한다(§27).",
   "unit": "순매수 수량(주). 금액이 아니라서 종목 간 직접 비교는 할 수 없다.",
-  "fetchedAt": "2026-12-14"
+  "fetchedAt": "2026-12-15"
  },
  "items": [
   {
@@ -772,6 +772,13 @@
      "foreign": -5066851,
      "institution": -1142104,
      "close": 179500
+    },
+    {
+     "d": "20261214",
+     "individual": 3321284,
+     "foreign": -5389092,
+     "institution": 2002468,
+     "close": 175200
     }
    ]
   },
@@ -1542,777 +1549,13 @@
      "foreign": -803531,
      "institution": -201753,
      "close": 1194000
-    }
-   ]
-  },
-  {
-   "code": "122630",
-   "name": "KODEX 레버리지",
-   "kind": "etf",
-   "group": "index_lev",
-   "series": [
-    {
-     "d": "20260706",
-     "individual": 157345,
-     "foreign": -176751,
-     "institution": 19253,
-     "close": 176630
-    },
-    {
-     "d": "20260707",
-     "individual": 1543670,
-     "foreign": 122535,
-     "institution": -1742008,
-     "close": 158895
-    },
-    {
-     "d": "20260708",
-     "individual": 738971,
-     "foreign": 64612,
-     "institution": -817478,
-     "close": 142500
-    },
-    {
-     "d": "20260709",
-     "individual": 13334,
-     "foreign": 238661,
-     "institution": -254054,
-     "close": 144420
-    },
-    {
-     "d": "20260710",
-     "individual": -1054576,
-     "foreign": -111290,
-     "institution": 1112156,
-     "close": 150695
-    },
-    {
-     "d": "20260713",
-     "individual": 3241371,
-     "foreign": -121056,
-     "institution": -3131696,
-     "close": 121900
-    },
-    {
-     "d": "20260714",
-     "individual": -131496,
-     "foreign": 414053,
-     "institution": -336035,
-     "close": 123580
-    },
-    {
-     "d": "20260715",
-     "individual": -2144467,
-     "foreign": 550463,
-     "institution": 1634556,
-     "close": 139470
-    },
-    {
-     "d": "20260716",
-     "individual": 1629912,
-     "foreign": 567436,
-     "institution": -2227023,
-     "close": 120500
-    },
-    {
-     "d": "20260720",
-     "individual": 989437,
-     "foreign": 185905,
-     "institution": -1260778,
-     "close": 109435
-    },
-    {
-     "d": "20260721",
-     "individual": -732227,
-     "foreign": -9333,
-     "institution": 771602,
-     "close": 118065
-    },
-    {
-     "d": "20260722",
-     "individual": -656243,
-     "foreign": -66561,
-     "institution": 739839,
-     "close": 118480
-    },
-    {
-     "d": "20260723",
-     "individual": -478990,
-     "foreign": -201649,
-     "institution": 701689,
-     "close": 128950
-    },
-    {
-     "d": "20260724",
-     "individual": 2008525,
-     "foreign": 21078,
-     "institution": -2098245,
-     "close": 113390
-    },
-    {
-     "d": "20260727",
-     "individual": 360349,
-     "foreign": 206223,
-     "institution": -573415,
-     "close": 116435
-    },
-    {
-     "d": "20260728",
-     "individual": 3043010,
-     "foreign": -59029,
-     "institution": -3068720,
-     "close": 90130
-    },
-    {
-     "d": "20260729",
-     "individual": 3593565,
-     "foreign": -403670,
-     "institution": -3228778,
-     "close": 79020
-    },
-    {
-     "d": "20260730",
-     "individual": 22258,
-     "foreign": 550167,
-     "institution": -615536,
-     "close": 75595
-    },
-    {
-     "d": "20260731",
-     "individual": -5011958,
-     "foreign": 6380,
-     "institution": 4949750,
-     "close": 110945
-    },
-    {
-     "d": "20260803",
-     "individual": 2767158,
-     "foreign": -383069,
-     "institution": -2387623,
-     "close": 93670
-    },
-    {
-     "d": "20260804",
-     "individual": -805954,
-     "foreign": 610999,
-     "institution": 199065,
-     "close": 95335
-    },
-    {
-     "d": "20260805",
-     "individual": -1104506,
-     "foreign": -52355,
-     "institution": 1145315,
-     "close": 102755
-    },
-    {
-     "d": "20260806",
-     "individual": 1909013,
-     "foreign": -128598,
-     "institution": -1730053,
-     "close": 92200
-    },
-    {
-     "d": "20260807",
-     "individual": 39510,
-     "foreign": 273037,
-     "institution": -316218,
-     "close": 90690
-    },
-    {
-     "d": "20260810",
-     "individual": 391395,
-     "foreign": -14024,
-     "institution": -372758,
-     "close": 90770
-    },
-    {
-     "d": "20260811",
-     "individual": -517344,
-     "foreign": 200454,
-     "institution": 279332,
-     "close": 92580
-    },
-    {
-     "d": "20260812",
-     "individual": -1544781,
-     "foreign": 275592,
-     "institution": 1297368,
-     "close": 100300
-    },
-    {
-     "d": "20260813",
-     "individual": -904807,
-     "foreign": -131506,
-     "institution": 1107437,
-     "close": 107975
-    },
-    {
-     "d": "20260814",
-     "individual": -936258,
-     "foreign": 171123,
-     "institution": 817575,
-     "close": 113525
-    },
-    {
-     "d": "20260818",
-     "individual": 117383,
-     "foreign": -146096,
-     "institution": -27626,
-     "close": 110465
-    },
-    {
-     "d": "20260819",
-     "individual": 2188556,
-     "foreign": -25533,
-     "institution": -2246399,
-     "close": 96740
-    },
-    {
-     "d": "20260820",
-     "individual": -2195407,
-     "foreign": 697683,
-     "institution": 1536210,
-     "close": 108710
-    },
-    {
-     "d": "20260821",
-     "individual": -806466,
-     "foreign": 39890,
-     "institution": 798464,
-     "close": 112240
-    },
-    {
-     "d": "20260824",
-     "individual": 982914,
-     "foreign": -19342,
-     "institution": -930310,
-     "close": 104015
-    },
-    {
-     "d": "20260825",
-     "individual": 477388,
-     "foreign": 303633,
-     "institution": -798567,
-     "close": 105550
-    },
-    {
-     "d": "20260826",
-     "individual": -802707,
-     "foreign": -11146,
-     "institution": 864861,
-     "close": 107495
-    },
-    {
-     "d": "20260827",
-     "individual": -147644,
-     "foreign": 235227,
-     "institution": -75483,
-     "close": 110390
-    },
-    {
-     "d": "20260828",
-     "individual": 383998,
-     "foreign": 19369,
-     "institution": -406392,
-     "close": 106370
-    },
-    {
-     "d": "20260831",
-     "individual": -28966,
-     "foreign": 135322,
-     "institution": -102495,
-     "close": 107080
-    },
-    {
-     "d": "20260901",
-     "individual": -557062,
-     "foreign": 101506,
-     "institution": 450210,
-     "close": 107725
-    },
-    {
-     "d": "20260902",
-     "individual": 1963639,
-     "foreign": -67301,
-     "institution": -1918695,
-     "close": 98900
-    },
-    {
-     "d": "20260903",
-     "individual": -889843,
-     "foreign": 398224,
-     "institution": 513036,
-     "close": 99100
-    },
-    {
-     "d": "20260904",
-     "individual": -984237,
-     "foreign": 96724,
-     "institution": 898684,
-     "close": 103055
-    },
-    {
-     "d": "20260907",
-     "individual": -1584399,
-     "foreign": 67276,
-     "institution": 1652464,
-     "close": 113045
-    },
-    {
-     "d": "20260908",
-     "individual": -616404,
-     "foreign": 38933,
-     "institution": 574538,
-     "close": 112150
-    },
-    {
-     "d": "20260909",
-     "individual": -94885,
-     "foreign": 144092,
-     "institution": -31665,
-     "close": 115580
-    },
-    {
-     "d": "20260910",
-     "individual": 158647,
-     "foreign": 18649,
-     "institution": -185920,
-     "close": 115000
-    },
-    {
-     "d": "20260911",
-     "individual": 660768,
-     "foreign": 34003,
-     "institution": -723500,
-     "close": 109995
-    },
-    {
-     "d": "20260914",
-     "individual": 1254020,
-     "foreign": 274931,
-     "institution": -1564310,
-     "close": 102095
-    },
-    {
-     "d": "20260915",
-     "individual": 1155959,
-     "foreign": 440494,
-     "institution": -1612441,
-     "close": 99690
-    },
-    {
-     "d": "20260916",
-     "individual": -992020,
-     "foreign": 146698,
-     "institution": 853078,
-     "close": 103580
-    },
-    {
-     "d": "20260917",
-     "individual": 437628,
-     "foreign": -100068,
-     "institution": -341234,
-     "close": 103490
-    },
-    {
-     "d": "20260918",
-     "individual": -1709852,
-     "foreign": 66746,
-     "institution": 1695661,
-     "close": 109265
-    },
-    {
-     "d": "20260921",
-     "individual": -791562,
-     "foreign": 47698,
-     "institution": 839556,
-     "close": 114060
-    },
-    {
-     "d": "20260922",
-     "individual": 154724,
-     "foreign": 284030,
-     "institution": -433508,
-     "close": 114400
-    },
-    {
-     "d": "20260923",
-     "individual": -145793,
-     "foreign": 11119,
-     "institution": 138367,
-     "close": 116975
-    },
-    {
-     "d": "20260928",
-     "individual": 1492028,
-     "foreign": 85610,
-     "institution": -1604210,
-     "close": 109370
-    },
-    {
-     "d": "20260929",
-     "individual": 490090,
-     "foreign": -11792,
-     "institution": -486749,
-     "close": 110285
-    },
-    {
-     "d": "20260930",
-     "individual": 24021,
-     "foreign": 193326,
-     "institution": -221667,
-     "close": 109470
-    },
-    {
-     "d": "20261001",
-     "individual": -371834,
-     "foreign": 178253,
-     "institution": 185174,
-     "close": 113255
-    },
-    {
-     "d": "20261002",
-     "individual": -804366,
-     "foreign": 53538,
-     "institution": 766894,
-     "close": 114395
-    },
-    {
-     "d": "20261006",
-     "individual": 817159,
-     "foreign": 83503,
-     "institution": -919053,
-     "close": 111805
-    },
-    {
-     "d": "20261007",
-     "individual": 650684,
-     "foreign": 206025,
-     "institution": -862691,
-     "close": 107230
-    },
-    {
-     "d": "20261008",
-     "individual": 1556321,
-     "foreign": -20533,
-     "institution": -1564788,
-     "close": 101400
-    },
-    {
-     "d": "20261012",
-     "individual": 1703036,
-     "foreign": 145718,
-     "institution": -1873058,
-     "close": 93620
-    },
-    {
-     "d": "20261013",
-     "individual": 4381212,
-     "foreign": 44902,
-     "institution": -4579737,
-     "close": 81965
-    },
-    {
-     "d": "20261014",
-     "individual": -172017,
-     "foreign": 187637,
-     "institution": -6725,
-     "close": 81100
-    },
-    {
-     "d": "20261015",
-     "individual": 4433520,
-     "foreign": 167606,
-     "institution": -4725397,
-     "close": 67785
-    },
-    {
-     "d": "20261016",
-     "individual": -557306,
-     "foreign": 99851,
-     "institution": 428610,
-     "close": 70415
-    },
-    {
-     "d": "20261019",
-     "individual": 848257,
-     "foreign": -463263,
-     "institution": -358696,
-     "close": 72255
-    },
-    {
-     "d": "20261020",
-     "individual": 433771,
-     "foreign": 534304,
-     "institution": -989970,
-     "close": 67170
-    },
-    {
-     "d": "20261021",
-     "individual": -1116981,
-     "foreign": 250660,
-     "institution": 828944,
-     "close": 71740
-    },
-    {
-     "d": "20261022",
-     "individual": 1121226,
-     "foreign": 97639,
-     "institution": -1226543,
-     "close": 66770
-    },
-    {
-     "d": "20261023",
-     "individual": 33121,
-     "foreign": 243769,
-     "institution": -255552,
-     "close": 67415
-    },
-    {
-     "d": "20261026",
-     "individual": 92781,
-     "foreign": 112262,
-     "institution": -221022,
-     "close": 65475
-    },
-    {
-     "d": "20261027",
-     "individual": -1181027,
-     "foreign": -213314,
-     "institution": 1404105,
-     "close": 69955
-    },
-    {
-     "d": "20261028",
-     "individual": -2386307,
-     "foreign": -53480,
-     "institution": 2484830,
-     "close": 80280
-    },
-    {
-     "d": "20261029",
-     "individual": -461156,
-     "foreign": 313689,
-     "institution": 176594,
-     "close": 78550
-    },
-    {
-     "d": "20261030",
-     "individual": 720657,
-     "foreign": 101969,
-     "institution": -849686,
-     "close": 72545
-    },
-    {
-     "d": "20261102",
-     "individual": -490573,
-     "foreign": -100090,
-     "institution": 610471,
-     "close": 75850
-    },
-    {
-     "d": "20261103",
-     "individual": 1471675,
-     "foreign": 230627,
-     "institution": -1735655,
-     "close": 70095
-    },
-    {
-     "d": "20261104",
-     "individual": 987579,
-     "foreign": 245720,
-     "institution": -1286036,
-     "close": 70500
-    },
-    {
-     "d": "20261105",
-     "individual": 2636372,
-     "foreign": -95254,
-     "institution": -2545706,
-     "close": 62500
-    },
-    {
-     "d": "20261106",
-     "individual": 1908364,
-     "foreign": 593863,
-     "institution": -2581191,
-     "close": 54460
-    },
-    {
-     "d": "20261109",
-     "individual": 33171,
-     "foreign": 144073,
-     "institution": -173845,
-     "close": 53665
-    },
-    {
-     "d": "20261110",
-     "individual": -1002987,
-     "foreign": -3061,
-     "institution": 1024945,
-     "close": 58435
-    },
-    {
-     "d": "20261111",
-     "individual": -231880,
-     "foreign": 337444,
-     "institution": -106586,
-     "close": 61995
-    },
-    {
-     "d": "20261112",
-     "individual": -565501,
-     "foreign": 451885,
-     "institution": 182669,
-     "close": 61550
-    },
-    {
-     "d": "20261113",
-     "individual": 166124,
-     "foreign": -403000,
-     "institution": 198049,
-     "close": 59925
-    },
-    {
-     "d": "20261116",
-     "individual": 578217,
-     "foreign": 539645,
-     "institution": -1161936,
-     "close": 55035
-    },
-    {
-     "d": "20261117",
-     "individual": 1376149,
-     "foreign": -91861,
-     "institution": -1275323,
-     "close": 52175
-    },
-    {
-     "d": "20261118",
-     "individual": -614240,
-     "foreign": -218789,
-     "institution": 827203,
-     "close": 54400
-    },
-    {
-     "d": "20261119",
-     "individual": 352628,
-     "foreign": 563371,
-     "institution": -924224,
-     "close": 56035
-    },
-    {
-     "d": "20261120",
-     "individual": 1976146,
-     "foreign": 15015,
-     "institution": -1596864,
-     "close": 49925
-    },
-    {
-     "d": "20261123",
-     "individual": 1927597,
-     "foreign": -191325,
-     "institution": -1787494,
-     "close": 46585
-    },
-    {
-     "d": "20261124",
-     "individual": -3873110,
-     "foreign": 772600,
-     "institution": 3178954,
-     "close": 52935
-    },
-    {
-     "d": "20261125",
-     "individual": 2547756,
-     "foreign": -278790,
-     "institution": -2316633,
-     "close": 45430
-    },
-    {
-     "d": "20261126",
-     "individual": -156364,
-     "foreign": 213405,
-     "institution": -38261,
-     "close": 45885
-    },
-    {
-     "d": "20261127",
-     "individual": 641997,
-     "foreign": 313425,
-     "institution": -1031209,
-     "close": 49935
-    },
-    {
-     "d": "20261130",
-     "individual": -2630464,
-     "foreign": 886546,
-     "institution": 1844387,
-     "close": 55950
-    },
-    {
-     "d": "20261201",
-     "individual": -1591173,
-     "foreign": -381814,
-     "institution": 2038723,
-     "close": 58270
-    },
-    {
-     "d": "20261202",
-     "individual": -684942,
-     "foreign": -177603,
-     "institution": 870545,
-     "close": 59715
-    },
-    {
-     "d": "20261203",
-     "individual": -419058,
-     "foreign": -3885,
-     "institution": 449502,
-     "close": 63665
-    },
-    {
-     "d": "20261204",
-     "individual": -747699,
-     "foreign": 137769,
-     "institution": 643862,
-     "close": 56890
-    },
-    {
-     "d": "20261207",
-     "individual": 334730,
-     "foreign": -220388,
-     "institution": -123809,
-     "close": 56065
-    },
-    {
-     "d": "20261208",
-     "individual": 382416,
-     "foreign": -111593,
-     "institution": -268647,
-     "close": 58190
-    },
-    {
-     "d": "20261209",
-     "individual": 636803,
-     "foreign": -314618,
-     "institution": -328662,
-     "close": 56475
-    },
-    {
-     "d": "20261210",
-     "individual": -1323964,
-     "foreign": 552000,
-     "institution": 782166,
-     "close": 58780
     },
     {
-     "d": "20261211",
-     "individual": 1724366,
-     "foreign": 351871,
-     "institution": -2116464,
-     "close": 51775
+     "d": "20261214",
+     "individual": -545529,
+     "foreign": 89985,
+     "institution": -279232,
+     "close": 1187000
     }
    ]
   },
@@ -3084,6 +2327,791 @@
      "foreign": -1414404,
      "institution": -11517363,
      "close": 4040
+    },
+    {
+     "d": "20261214",
+     "individual": -19664987,
+     "foreign": 2905128,
+     "institution": 16732140,
+     "close": 4365
+    }
+   ]
+  },
+  {
+   "code": "122630",
+   "name": "KODEX 레버리지",
+   "kind": "etf",
+   "group": "index_lev",
+   "series": [
+    {
+     "d": "20260706",
+     "individual": 157345,
+     "foreign": -176751,
+     "institution": 19253,
+     "close": 176630
+    },
+    {
+     "d": "20260707",
+     "individual": 1543670,
+     "foreign": 122535,
+     "institution": -1742008,
+     "close": 158895
+    },
+    {
+     "d": "20260708",
+     "individual": 738971,
+     "foreign": 64612,
+     "institution": -817478,
+     "close": 142500
+    },
+    {
+     "d": "20260709",
+     "individual": 13334,
+     "foreign": 238661,
+     "institution": -254054,
+     "close": 144420
+    },
+    {
+     "d": "20260710",
+     "individual": -1054576,
+     "foreign": -111290,
+     "institution": 1112156,
+     "close": 150695
+    },
+    {
+     "d": "20260713",
+     "individual": 3241371,
+     "foreign": -121056,
+     "institution": -3131696,
+     "close": 121900
+    },
+    {
+     "d": "20260714",
+     "individual": -131496,
+     "foreign": 414053,
+     "institution": -336035,
+     "close": 123580
+    },
+    {
+     "d": "20260715",
+     "individual": -2144467,
+     "foreign": 550463,
+     "institution": 1634556,
+     "close": 139470
+    },
+    {
+     "d": "20260716",
+     "individual": 1629912,
+     "foreign": 567436,
+     "institution": -2227023,
+     "close": 120500
+    },
+    {
+     "d": "20260720",
+     "individual": 989437,
+     "foreign": 185905,
+     "institution": -1260778,
+     "close": 109435
+    },
+    {
+     "d": "20260721",
+     "individual": -732227,
+     "foreign": -9333,
+     "institution": 771602,
+     "close": 118065
+    },
+    {
+     "d": "20260722",
+     "individual": -656243,
+     "foreign": -66561,
+     "institution": 739839,
+     "close": 118480
+    },
+    {
+     "d": "20260723",
+     "individual": -478990,
+     "foreign": -201649,
+     "institution": 701689,
+     "close": 128950
+    },
+    {
+     "d": "20260724",
+     "individual": 2008525,
+     "foreign": 21078,
+     "institution": -2098245,
+     "close": 113390
+    },
+    {
+     "d": "20260727",
+     "individual": 360349,
+     "foreign": 206223,
+     "institution": -573415,
+     "close": 116435
+    },
+    {
+     "d": "20260728",
+     "individual": 3043010,
+     "foreign": -59029,
+     "institution": -3068720,
+     "close": 90130
+    },
+    {
+     "d": "20260729",
+     "individual": 3593565,
+     "foreign": -403670,
+     "institution": -3228778,
+     "close": 79020
+    },
+    {
+     "d": "20260730",
+     "individual": 22258,
+     "foreign": 550167,
+     "institution": -615536,
+     "close": 75595
+    },
+    {
+     "d": "20260731",
+     "individual": -5011958,
+     "foreign": 6380,
+     "institution": 4949750,
+     "close": 110945
+    },
+    {
+     "d": "20260803",
+     "individual": 2767158,
+     "foreign": -383069,
+     "institution": -2387623,
+     "close": 93670
+    },
+    {
+     "d": "20260804",
+     "individual": -805954,
+     "foreign": 610999,
+     "institution": 199065,
+     "close": 95335
+    },
+    {
+     "d": "20260805",
+     "individual": -1104506,
+     "foreign": -52355,
+     "institution": 1145315,
+     "close": 102755
+    },
+    {
+     "d": "20260806",
+     "individual": 1909013,
+     "foreign": -128598,
+     "institution": -1730053,
+     "close": 92200
+    },
+    {
+     "d": "20260807",
+     "individual": 39510,
+     "foreign": 273037,
+     "institution": -316218,
+     "close": 90690
+    },
+    {
+     "d": "20260810",
+     "individual": 391395,
+     "foreign": -14024,
+     "institution": -372758,
+     "close": 90770
+    },
+    {
+     "d": "20260811",
+     "individual": -517344,
+     "foreign": 200454,
+     "institution": 279332,
+     "close": 92580
+    },
+    {
+     "d": "20260812",
+     "individual": -1544781,
+     "foreign": 275592,
+     "institution": 1297368,
+     "close": 100300
+    },
+    {
+     "d": "20260813",
+     "individual": -904807,
+     "foreign": -131506,
+     "institution": 1107437,
+     "close": 107975
+    },
+    {
+     "d": "20260814",
+     "individual": -936258,
+     "foreign": 171123,
+     "institution": 817575,
+     "close": 113525
+    },
+    {
+     "d": "20260818",
+     "individual": 117383,
+     "foreign": -146096,
+     "institution": -27626,
+     "close": 110465
+    },
+    {
+     "d": "20260819",
+     "individual": 2188556,
+     "foreign": -25533,
+     "institution": -2246399,
+     "close": 96740
+    },
+    {
+     "d": "20260820",
+     "individual": -2195407,
+     "foreign": 697683,
+     "institution": 1536210,
+     "close": 108710
+    },
+    {
+     "d": "20260821",
+     "individual": -806466,
+     "foreign": 39890,
+     "institution": 798464,
+     "close": 112240
+    },
+    {
+     "d": "20260824",
+     "individual": 982914,
+     "foreign": -19342,
+     "institution": -930310,
+     "close": 104015
+    },
+    {
+     "d": "20260825",
+     "individual": 477388,
+     "foreign": 303633,
+     "institution": -798567,
+     "close": 105550
+    },
+    {
+     "d": "20260826",
+     "individual": -802707,
+     "foreign": -11146,
+     "institution": 864861,
+     "close": 107495
+    },
+    {
+     "d": "20260827",
+     "individual": -147644,
+     "foreign": 235227,
+     "institution": -75483,
+     "close": 110390
+    },
+    {
+     "d": "20260828",
+     "individual": 383998,
+     "foreign": 19369,
+     "institution": -406392,
+     "close": 106370
+    },
+    {
+     "d": "20260831",
+     "individual": -28966,
+     "foreign": 135322,
+     "institution": -102495,
+     "close": 107080
+    },
+    {
+     "d": "20260901",
+     "individual": -557062,
+     "foreign": 101506,
+     "institution": 450210,
+     "close": 107725
+    },
+    {
+     "d": "20260902",
+     "individual": 1963639,
+     "foreign": -67301,
+     "institution": -1918695,
+     "close": 98900
+    },
+    {
+     "d": "20260903",
+     "individual": -889843,
+     "foreign": 398224,
+     "institution": 513036,
+     "close": 99100
+    },
+    {
+     "d": "20260904",
+     "individual": -984237,
+     "foreign": 96724,
+     "institution": 898684,
+     "close": 103055
+    },
+    {
+     "d": "20260907",
+     "individual": -1584399,
+     "foreign": 67276,
+     "institution": 1652464,
+     "close": 113045
+    },
+    {
+     "d": "20260908",
+     "individual": -616404,
+     "foreign": 38933,
+     "institution": 574538,
+     "close": 112150
+    },
+    {
+     "d": "20260909",
+     "individual": -94885,
+     "foreign": 144092,
+     "institution": -31665,
+     "close": 115580
+    },
+    {
+     "d": "20260910",
+     "individual": 158647,
+     "foreign": 18649,
+     "institution": -185920,
+     "close": 115000
+    },
+    {
+     "d": "20260911",
+     "individual": 660768,
+     "foreign": 34003,
+     "institution": -723500,
+     "close": 109995
+    },
+    {
+     "d": "20260914",
+     "individual": 1254020,
+     "foreign": 274931,
+     "institution": -1564310,
+     "close": 102095
+    },
+    {
+     "d": "20260915",
+     "individual": 1155959,
+     "foreign": 440494,
+     "institution": -1612441,
+     "close": 99690
+    },
+    {
+     "d": "20260916",
+     "individual": -992020,
+     "foreign": 146698,
+     "institution": 853078,
+     "close": 103580
+    },
+    {
+     "d": "20260917",
+     "individual": 437628,
+     "foreign": -100068,
+     "institution": -341234,
+     "close": 103490
+    },
+    {
+     "d": "20260918",
+     "individual": -1709852,
+     "foreign": 66746,
+     "institution": 1695661,
+     "close": 109265
+    },
+    {
+     "d": "20260921",
+     "individual": -791562,
+     "foreign": 47698,
+     "institution": 839556,
+     "close": 114060
+    },
+    {
+     "d": "20260922",
+     "individual": 154724,
+     "foreign": 284030,
+     "institution": -433508,
+     "close": 114400
+    },
+    {
+     "d": "20260923",
+     "individual": -145793,
+     "foreign": 11119,
+     "institution": 138367,
+     "close": 116975
+    },
+    {
+     "d": "20260928",
+     "individual": 1492028,
+     "foreign": 85610,
+     "institution": -1604210,
+     "close": 109370
+    },
+    {
+     "d": "20260929",
+     "individual": 490090,
+     "foreign": -11792,
+     "institution": -486749,
+     "close": 110285
+    },
+    {
+     "d": "20260930",
+     "individual": 24021,
+     "foreign": 193326,
+     "institution": -221667,
+     "close": 109470
+    },
+    {
+     "d": "20261001",
+     "individual": -371834,
+     "foreign": 178253,
+     "institution": 185174,
+     "close": 113255
+    },
+    {
+     "d": "20261002",
+     "individual": -804366,
+     "foreign": 53538,
+     "institution": 766894,
+     "close": 114395
+    },
+    {
+     "d": "20261006",
+     "individual": 817159,
+     "foreign": 83503,
+     "institution": -919053,
+     "close": 111805
+    },
+    {
+     "d": "20261007",
+     "individual": 650684,
+     "foreign": 206025,
+     "institution": -862691,
+     "close": 107230
+    },
+    {
+     "d": "20261008",
+     "individual": 1556321,
+     "foreign": -20533,
+     "institution": -1564788,
+     "close": 101400
+    },
+    {
+     "d": "20261012",
+     "individual": 1703036,
+     "foreign": 145718,
+     "institution": -1873058,
+     "close": 93620
+    },
+    {
+     "d": "20261013",
+     "individual": 4381212,
+     "foreign": 44902,
+     "institution": -4579737,
+     "close": 81965
+    },
+    {
+     "d": "20261014",
+     "individual": -172017,
+     "foreign": 187637,
+     "institution": -6725,
+     "close": 81100
+    },
+    {
+     "d": "20261015",
+     "individual": 4433520,
+     "foreign": 167606,
+     "institution": -4725397,
+     "close": 67785
+    },
+    {
+     "d": "20261016",
+     "individual": -557306,
+     "foreign": 99851,
+     "institution": 428610,
+     "close": 70415
+    },
+    {
+     "d": "20261019",
+     "individual": 848257,
+     "foreign": -463263,
+     "institution": -358696,
+     "close": 72255
+    },
+    {
+     "d": "20261020",
+     "individual": 433771,
+     "foreign": 534304,
+     "institution": -989970,
+     "close": 67170
+    },
+    {
+     "d": "20261021",
+     "individual": -1116981,
+     "foreign": 250660,
+     "institution": 828944,
+     "close": 71740
+    },
+    {
+     "d": "20261022",
+     "individual": 1121226,
+     "foreign": 97639,
+     "institution": -1226543,
+     "close": 66770
+    },
+    {
+     "d": "20261023",
+     "individual": 33121,
+     "foreign": 243769,
+     "institution": -255552,
+     "close": 67415
+    },
+    {
+     "d": "20261026",
+     "individual": 92781,
+     "foreign": 112262,
+     "institution": -221022,
+     "close": 65475
+    },
+    {
+     "d": "20261027",
+     "individual": -1181027,
+     "foreign": -213314,
+     "institution": 1404105,
+     "close": 69955
+    },
+    {
+     "d": "20261028",
+     "individual": -2386307,
+     "foreign": -53480,
+     "institution": 2484830,
+     "close": 80280
+    },
+    {
+     "d": "20261029",
+     "individual": -461156,
+     "foreign": 313689,
+     "institution": 176594,
+     "close": 78550
+    },
+    {
+     "d": "20261030",
+     "individual": 720657,
+     "foreign": 101969,
+     "institution": -849686,
+     "close": 72545
+    },
+    {
+     "d": "20261102",
+     "individual": -490573,
+     "foreign": -100090,
+     "institution": 610471,
+     "close": 75850
+    },
+    {
+     "d": "20261103",
+     "individual": 1471675,
+     "foreign": 230627,
+     "institution": -1735655,
+     "close": 70095
+    },
+    {
+     "d": "20261104",
+     "individual": 987579,
+     "foreign": 245720,
+     "institution": -1286036,
+     "close": 70500
+    },
+    {
+     "d": "20261105",
+     "individual": 2636372,
+     "foreign": -95254,
+     "institution": -2545706,
+     "close": 62500
+    },
+    {
+     "d": "20261106",
+     "individual": 1908364,
+     "foreign": 593863,
+     "institution": -2581191,
+     "close": 54460
+    },
+    {
+     "d": "20261109",
+     "individual": 33171,
+     "foreign": 144073,
+     "institution": -173845,
+     "close": 53665
+    },
+    {
+     "d": "20261110",
+     "individual": -1002987,
+     "foreign": -3061,
+     "institution": 1024945,
+     "close": 58435
+    },
+    {
+     "d": "20261111",
+     "individual": -231880,
+     "foreign": 337444,
+     "institution": -106586,
+     "close": 61995
+    },
+    {
+     "d": "20261112",
+     "individual": -565501,
+     "foreign": 451885,
+     "institution": 182669,
+     "close": 61550
+    },
+    {
+     "d": "20261113",
+     "individual": 166124,
+     "foreign": -403000,
+     "institution": 198049,
+     "close": 59925
+    },
+    {
+     "d": "20261116",
+     "individual": 578217,
+     "foreign": 539645,
+     "institution": -1161936,
+     "close": 55035
+    },
+    {
+     "d": "20261117",
+     "individual": 1376149,
+     "foreign": -91861,
+     "institution": -1275323,
+     "close": 52175
+    },
+    {
+     "d": "20261118",
+     "individual": -614240,
+     "foreign": -218789,
+     "institution": 827203,
+     "close": 54400
+    },
+    {
+     "d": "20261119",
+     "individual": 352628,
+     "foreign": 563371,
+     "institution": -924224,
+     "close": 56035
+    },
+    {
+     "d": "20261120",
+     "individual": 1976146,
+     "foreign": 15015,
+     "institution": -1596864,
+     "close": 49925
+    },
+    {
+     "d": "20261123",
+     "individual": 1927597,
+     "foreign": -191325,
+     "institution": -1787494,
+     "close": 46585
+    },
+    {
+     "d": "20261124",
+     "individual": -3873110,
+     "foreign": 772600,
+     "institution": 3178954,
+     "close": 52935
+    },
+    {
+     "d": "20261125",
+     "individual": 2547756,
+     "foreign": -278790,
+     "institution": -2316633,
+     "close": 45430
+    },
+    {
+     "d": "20261126",
+     "individual": -156364,
+     "foreign": 213405,
+     "institution": -38261,
+     "close": 45885
+    },
+    {
+     "d": "20261127",
+     "individual": 641997,
+     "foreign": 313425,
+     "institution": -1031209,
+     "close": 49935
+    },
+    {
+     "d": "20261130",
+     "individual": -2630464,
+     "foreign": 886546,
+     "institution": 1844387,
+     "close": 55950
+    },
+    {
+     "d": "20261201",
+     "individual": -1591173,
+     "foreign": -381814,
+     "institution": 2038723,
+     "close": 58270
+    },
+    {
+     "d": "20261202",
+     "individual": -684942,
+     "foreign": -177603,
+     "institution": 870545,
+     "close": 59715
+    },
+    {
+     "d": "20261203",
+     "individual": -419058,
+     "foreign": -3885,
+     "institution": 449502,
+     "close": 63665
+    },
+    {
+     "d": "20261204",
+     "individual": -747699,
+     "foreign": 137769,
+     "institution": 643862,
+     "close": 56890
+    },
+    {
+     "d": "20261207",
+     "individual": 334730,
+     "foreign": -220388,
+     "institution": -123809,
+     "close": 56065
+    },
+    {
+     "d": "20261208",
+     "individual": 382416,
+     "foreign": -111593,
+     "institution": -268647,
+     "close": 58190
+    },
+    {
+     "d": "20261209",
+     "individual": 636803,
+     "foreign": -314618,
+     "institution": -328662,
+     "close": 56475
+    },
+    {
+     "d": "20261210",
+     "individual": -1323964,
+     "foreign": 552000,
+     "institution": 782166,
+     "close": 58780
+    },
+    {
+     "d": "20261211",
+     "individual": 1724366,
+     "foreign": 351871,
+     "institution": -2116464,
+     "close": 51775
+    },
+    {
+     "d": "20261214",
+     "individual": -399767,
+     "foreign": -453072,
+     "institution": 877006,
+     "close": 52955
     }
    ]
   },
@@ -3855,777 +3883,13 @@
      "foreign": -2796978,
      "institution": -1373584,
      "close": 3975
-    }
-   ]
-  },
-  {
-   "code": "0195S0",
-   "name": "TIGER SK하이닉스단일종목레버리지",
-   "kind": "etf",
-   "group": "single_lev",
-   "series": [
-    {
-     "d": "20260706",
-     "individual": 299285,
-     "foreign": -2513238,
-     "institution": 2099699,
-     "close": 21415
-    },
-    {
-     "d": "20260707",
-     "individual": 5742660,
-     "foreign": -818332,
-     "institution": -4440010,
-     "close": 18750
-    },
-    {
-     "d": "20260708",
-     "individual": 2410527,
-     "foreign": 410007,
-     "institution": -2567770,
-     "close": 16625
-    },
-    {
-     "d": "20260709",
-     "individual": -452280,
-     "foreign": 851542,
-     "institution": -922573,
-     "close": 18645
-    },
-    {
-     "d": "20260710",
-     "individual": 949601,
-     "foreign": -905480,
-     "institution": 36654,
-     "close": 18450
-    },
-    {
-     "d": "20260713",
-     "individual": 10913745,
-     "foreign": -1278019,
-     "institution": -10373402,
-     "close": 12510
-    },
-    {
-     "d": "20260714",
-     "individual": -5383899,
-     "foreign": 3728038,
-     "institution": 1751222,
-     "close": 13475
-    },
-    {
-     "d": "20260715",
-     "individual": -6463139,
-     "foreign": 5194476,
-     "institution": 1191320,
-     "close": 15955
-    },
-    {
-     "d": "20260716",
-     "individual": 10003640,
-     "foreign": -2897539,
-     "institution": -7313409,
-     "close": 12260
-    },
-    {
-     "d": "20260720",
-     "individual": 1152606,
-     "foreign": 9686193,
-     "institution": -10482550,
-     "close": 11190
-    },
-    {
-     "d": "20260721",
-     "individual": -3743888,
-     "foreign": 3733679,
-     "institution": -191467,
-     "close": 12085
-    },
-    {
-     "d": "20260722",
-     "individual": -394690,
-     "foreign": 692267,
-     "institution": -247715,
-     "close": 11990
-    },
-    {
-     "d": "20260723",
-     "individual": -2891091,
-     "foreign": 197393,
-     "institution": 2690349,
-     "close": 13110
-    },
-    {
-     "d": "20260724",
-     "individual": 7309266,
-     "foreign": -4074865,
-     "institution": -3504618,
-     "close": 10990
-    },
-    {
-     "d": "20260727",
-     "individual": -72147,
-     "foreign": 2433700,
-     "institution": -1773106,
-     "close": 11740
-    },
-    {
-     "d": "20260728",
-     "individual": 17058561,
-     "foreign": -6481389,
-     "institution": -10699841,
-     "close": 8440
-    },
-    {
-     "d": "20260729",
-     "individual": 13183314,
-     "foreign": -10256696,
-     "institution": -3664992,
-     "close": 6655
-    },
-    {
-     "d": "20260730",
-     "individual": 747142,
-     "foreign": 1914461,
-     "institution": -3082353,
-     "close": 5910
-    },
-    {
-     "d": "20260731",
-     "individual": -17911498,
-     "foreign": 6542392,
-     "institution": 11062674,
-     "close": 9445
-    },
-    {
-     "d": "20260803",
-     "individual": -801636,
-     "foreign": 301473,
-     "institution": -304653,
-     "close": 7860
-    },
-    {
-     "d": "20260804",
-     "individual": -1815025,
-     "foreign": -9331812,
-     "institution": 10972545,
-     "close": 7935
-    },
-    {
-     "d": "20260805",
-     "individual": -2585436,
-     "foreign": 1295914,
-     "institution": 1056739,
-     "close": 8840
-    },
-    {
-     "d": "20260806",
-     "individual": 2847824,
-     "foreign": -1887242,
-     "institution": -1818112,
-     "close": 7035
-    },
-    {
-     "d": "20260807",
-     "individual": 331060,
-     "foreign": 105377,
-     "institution": -688373,
-     "close": 6290
-    },
-    {
-     "d": "20260810",
-     "individual": -488102,
-     "foreign": -692197,
-     "institution": 1029308,
-     "close": 6235
-    },
-    {
-     "d": "20260811",
-     "individual": -495870,
-     "foreign": 583166,
-     "institution": -314463,
-     "close": 6305
-    },
-    {
-     "d": "20260812",
-     "individual": -1214929,
-     "foreign": 1873909,
-     "institution": -36874,
-     "close": 6945
-    },
-    {
-     "d": "20260813",
-     "individual": -2513004,
-     "foreign": 1804690,
-     "institution": 1099451,
-     "close": 7790
-    },
-    {
-     "d": "20260814",
-     "individual": -1200789,
-     "foreign": 310934,
-     "institution": 848632,
-     "close": 8320
-    },
-    {
-     "d": "20260818",
-     "individual": -2046673,
-     "foreign": 938090,
-     "institution": 1376952,
-     "close": 8445
-    },
-    {
-     "d": "20260819",
-     "individual": 4610798,
-     "foreign": -1953177,
-     "institution": -2950876,
-     "close": 6875
-    },
-    {
-     "d": "20260820",
-     "individual": -2812550,
-     "foreign": 1117971,
-     "institution": 2066627,
-     "close": 8535
-    },
-    {
-     "d": "20260821",
-     "individual": -1259295,
-     "foreign": 704801,
-     "institution": 785096,
-     "close": 9005
-    },
-    {
-     "d": "20260824",
-     "individual": -414562,
-     "foreign": 624439,
-     "institution": -246769,
-     "close": 8400
-    },
-    {
-     "d": "20260825",
-     "individual": 1886802,
-     "foreign": -1006026,
-     "institution": -1452436,
-     "close": 8485
-    },
-    {
-     "d": "20260826",
-     "individual": -820696,
-     "foreign": 1091261,
-     "institution": -129449,
-     "close": 8545
-    },
-    {
-     "d": "20260827",
-     "individual": -1405609,
-     "foreign": 1099330,
-     "institution": 408584,
-     "close": 8910
-    },
-    {
-     "d": "20260828",
-     "individual": 836185,
-     "foreign": 278119,
-     "institution": -926830,
-     "close": 8170
-    },
-    {
-     "d": "20260831",
-     "individual": -1180459,
-     "foreign": 786177,
-     "institution": 85330,
-     "close": 8340
-    },
-    {
-     "d": "20260901",
-     "individual": -817788,
-     "foreign": 1026724,
-     "institution": -151444,
-     "close": 8575
-    },
-    {
-     "d": "20260902",
-     "individual": 2045265,
-     "foreign": -1369373,
-     "institution": -852913,
-     "close": 7755
-    },
-    {
-     "d": "20260903",
-     "individual": -338605,
-     "foreign": 747049,
-     "institution": -277616,
-     "close": 7550
-    },
-    {
-     "d": "20260904",
-     "individual": -2112554,
-     "foreign": 879343,
-     "institution": 1256863,
-     "close": 8060
-    },
-    {
-     "d": "20260907",
-     "individual": -4162512,
-     "foreign": 3616122,
-     "institution": 1020260,
-     "close": 9305
-    },
-    {
-     "d": "20260908",
-     "individual": -2649593,
-     "foreign": 629782,
-     "institution": 2069271,
-     "close": 9460
-    },
-    {
-     "d": "20260909",
-     "individual": -2613698,
-     "foreign": 1274146,
-     "institution": 1385577,
-     "close": 10175
-    },
-    {
-     "d": "20260910",
-     "individual": -239989,
-     "foreign": 222765,
-     "institution": -283551,
-     "close": 10150
-    },
-    {
-     "d": "20260911",
-     "individual": 1764963,
-     "foreign": -770921,
-     "institution": -1061899,
-     "close": 9740
-    },
-    {
-     "d": "20260914",
-     "individual": 3442574,
-     "foreign": -1811347,
-     "institution": -2096418,
-     "close": 8405
-    },
-    {
-     "d": "20260915",
-     "individual": 711519,
-     "foreign": -112251,
-     "institution": -636616,
-     "close": 8385
-    },
-    {
-     "d": "20260916",
-     "individual": -924508,
-     "foreign": 1418741,
-     "institution": -208654,
-     "close": 9050
-    },
-    {
-     "d": "20260917",
-     "individual": 77334,
-     "foreign": 475257,
-     "institution": -551319,
-     "close": 8895
-    },
-    {
-     "d": "20260918",
-     "individual": -2230050,
-     "foreign": 2147021,
-     "institution": 346306,
-     "close": 9945
-    },
-    {
-     "d": "20260921",
-     "individual": -632071,
-     "foreign": 789186,
-     "institution": 42017,
-     "close": 10165
-    },
-    {
-     "d": "20260922",
-     "individual": -1901682,
-     "foreign": 2151592,
-     "institution": -221428,
-     "close": 9830
-    },
-    {
-     "d": "20260923",
-     "individual": 166514,
-     "foreign": -52667,
-     "institution": -203370,
-     "close": 10095
-    },
-    {
-     "d": "20260928",
-     "individual": 1314572,
-     "foreign": -929188,
-     "institution": -946944,
-     "close": 9120
-    },
-    {
-     "d": "20260929",
-     "individual": 893165,
-     "foreign": -195306,
-     "institution": -853636,
-     "close": 9055
-    },
-    {
-     "d": "20260930",
-     "individual": -110485,
-     "foreign": 684197,
-     "institution": -340998,
-     "close": 9200
-    },
-    {
-     "d": "20261001",
-     "individual": -608447,
-     "foreign": 723452,
-     "institution": -16312,
-     "close": 9715
-    },
-    {
-     "d": "20261002",
-     "individual": -550785,
-     "foreign": 860476,
-     "institution": -335755,
-     "close": 9840
-    },
-    {
-     "d": "20261006",
-     "individual": 1209017,
-     "foreign": -846138,
-     "institution": -522367,
-     "close": 9125
-    },
-    {
-     "d": "20261007",
-     "individual": 1120323,
-     "foreign": -240984,
-     "institution": -955998,
-     "close": 8615
-    },
-    {
-     "d": "20261008",
-     "individual": 692341,
-     "foreign": -326689,
-     "institution": -429058,
-     "close": 8245
-    },
-    {
-     "d": "20261012",
-     "individual": 1415484,
-     "foreign": -768404,
-     "institution": -743121,
-     "close": 7395
-    },
-    {
-     "d": "20261013",
-     "individual": 3176274,
-     "foreign": -549381,
-     "institution": -2897814,
-     "close": 5905
-    },
-    {
-     "d": "20261014",
-     "individual": 244967,
-     "foreign": 865513,
-     "institution": -1117124,
-     "close": 5740
-    },
-    {
-     "d": "20261015",
-     "individual": 2719596,
-     "foreign": -895553,
-     "institution": -1709731,
-     "close": 4470
-    },
-    {
-     "d": "20261016",
-     "individual": 688614,
-     "foreign": 1361824,
-     "institution": -1424023,
-     "close": 4500
-    },
-    {
-     "d": "20261019",
-     "individual": 267384,
-     "foreign": -595119,
-     "institution": -345793,
-     "close": 4575
-    },
-    {
-     "d": "20261020",
-     "individual": 503571,
-     "foreign": -465795,
-     "institution": 114880,
-     "close": 4125
-    },
-    {
-     "d": "20261021",
-     "individual": -400555,
-     "foreign": 344765,
-     "institution": 562305,
-     "close": 4635
-    },
-    {
-     "d": "20261022",
-     "individual": -68834,
-     "foreign": 160325,
-     "institution": -339631,
-     "close": 4120
-    },
-    {
-     "d": "20261023",
-     "individual": -304329,
-     "foreign": 790861,
-     "institution": -355612,
-     "close": 4500
-    },
-    {
-     "d": "20261026",
-     "individual": 349821,
-     "foreign": 146084,
-     "institution": -603314,
-     "close": 4460
-    },
-    {
-     "d": "20261027",
-     "individual": -297946,
-     "foreign": 880057,
-     "institution": -500555,
-     "close": 4940
-    },
-    {
-     "d": "20261028",
-     "individual": -2533443,
-     "foreign": 2474477,
-     "institution": 55960,
-     "close": 6005
-    },
-    {
-     "d": "20261029",
-     "individual": -3326096,
-     "foreign": 3039136,
-     "institution": 420195,
-     "close": 6305
-    },
-    {
-     "d": "20261030",
-     "individual": 429125,
-     "foreign": -318260,
-     "institution": -183265,
-     "close": 5435
-    },
-    {
-     "d": "20261102",
-     "individual": 197450,
-     "foreign": 98635,
-     "institution": -457549,
-     "close": 5850
-    },
-    {
-     "d": "20261103",
-     "individual": 1475808,
-     "foreign": -230647,
-     "institution": -1301556,
-     "close": 5235
-    },
-    {
-     "d": "20261104",
-     "individual": 574482,
-     "foreign": 1454796,
-     "institution": -1966722,
-     "close": 5240
-    },
-    {
-     "d": "20261105",
-     "individual": 2518605,
-     "foreign": -406116,
-     "institution": -2371952,
-     "close": 4270
-    },
-    {
-     "d": "20261106",
-     "individual": 1871188,
-     "foreign": 4244715,
-     "institution": -6300081,
-     "close": 3375
-    },
-    {
-     "d": "20261109",
-     "individual": -2220600,
-     "foreign": 1762404,
-     "institution": 620248,
-     "close": 3360
-    },
-    {
-     "d": "20261110",
-     "individual": -1134873,
-     "foreign": 109987,
-     "institution": 1200090,
-     "close": 3840
-    },
-    {
-     "d": "20261111",
-     "individual": -21228,
-     "foreign": 384997,
-     "institution": -238025,
-     "close": 4240
-    },
-    {
-     "d": "20261112",
-     "individual": -1212102,
-     "foreign": 1040459,
-     "institution": 296394,
-     "close": 4085
-    },
-    {
-     "d": "20261113",
-     "individual": 1309338,
-     "foreign": -291699,
-     "institution": -985832,
-     "close": 3860
-    },
-    {
-     "d": "20261116",
-     "individual": 2321727,
-     "foreign": -2819964,
-     "institution": -494542,
-     "close": 3250
-    },
-    {
-     "d": "20261117",
-     "individual": 324025,
-     "foreign": 1584758,
-     "institution": -1941543,
-     "close": 3120
-    },
-    {
-     "d": "20261118",
-     "individual": -1539943,
-     "foreign": 3918846,
-     "institution": -2259575,
-     "close": 3375
-    },
-    {
-     "d": "20261119",
-     "individual": -194256,
-     "foreign": 898887,
-     "institution": -647255,
-     "close": 3610
-    },
-    {
-     "d": "20261120",
-     "individual": 1124221,
-     "foreign": -613704,
-     "institution": -674882,
-     "close": 3185
-    },
-    {
-     "d": "20261123",
-     "individual": 1524444,
-     "foreign": 604765,
-     "institution": -2262366,
-     "close": 3025
-    },
-    {
-     "d": "20261124",
-     "individual": -2394328,
-     "foreign": 2603274,
-     "institution": -94770,
-     "close": 3410
-    },
-    {
-     "d": "20261125",
-     "individual": 2401443,
-     "foreign": -1662074,
-     "institution": -1042395,
-     "close": 2670
-    },
-    {
-     "d": "20261126",
-     "individual": -319229,
-     "foreign": 1613277,
-     "institution": -1971928,
-     "close": 2795
-    },
-    {
-     "d": "20261127",
-     "individual": -2544792,
-     "foreign": 2745196,
-     "institution": -162263,
-     "close": 3160
-    },
-    {
-     "d": "20261130",
-     "individual": -1432688,
-     "foreign": 2245072,
-     "institution": -483249,
-     "close": 3750
-    },
-    {
-     "d": "20261201",
-     "individual": -3558942,
-     "foreign": 4532544,
-     "institution": 76591,
-     "close": 4020
-    },
-    {
-     "d": "20261202",
-     "individual": -837310,
-     "foreign": 2643707,
-     "institution": -1583728,
-     "close": 4190
-    },
-    {
-     "d": "20261203",
-     "individual": -1234395,
-     "foreign": 2317733,
-     "institution": -1073588,
-     "close": 4520
-    },
-    {
-     "d": "20261204",
-     "individual": -1929953,
-     "foreign": 2626138,
-     "institution": -839243,
-     "close": 3945
-    },
-    {
-     "d": "20261207",
-     "individual": 680893,
-     "foreign": -1655951,
-     "institution": 864980,
-     "close": 3815
-    },
-    {
-     "d": "20261208",
-     "individual": 973859,
-     "foreign": -431615,
-     "institution": -552632,
-     "close": 4035
-    },
-    {
-     "d": "20261209",
-     "individual": 327020,
-     "foreign": -959247,
-     "institution": 557614,
-     "close": 3785
-    },
-    {
-     "d": "20261210",
-     "individual": -508479,
-     "foreign": 974694,
-     "institution": -951330,
-     "close": 4030
     },
     {
-     "d": "20261211",
-     "individual": 3300562,
-     "foreign": 116619,
-     "institution": -4256977,
-     "close": 3375
+     "d": "20261214",
+     "individual": -3332385,
+     "foreign": 3168569,
+     "institution": 667201,
+     "close": 4130
     }
    ]
   },
@@ -5397,6 +4661,791 @@
      "foreign": -57821,
      "institution": 383062,
      "close": 4870
+    },
+    {
+     "d": "20261214",
+     "individual": 557511,
+     "foreign": -447841,
+     "institution": -199758,
+     "close": 4835
+    }
+   ]
+  },
+  {
+   "code": "0195S0",
+   "name": "TIGER SK하이닉스단일종목레버리지",
+   "kind": "etf",
+   "group": "single_lev",
+   "series": [
+    {
+     "d": "20260706",
+     "individual": 299285,
+     "foreign": -2513238,
+     "institution": 2099699,
+     "close": 21415
+    },
+    {
+     "d": "20260707",
+     "individual": 5742660,
+     "foreign": -818332,
+     "institution": -4440010,
+     "close": 18750
+    },
+    {
+     "d": "20260708",
+     "individual": 2410527,
+     "foreign": 410007,
+     "institution": -2567770,
+     "close": 16625
+    },
+    {
+     "d": "20260709",
+     "individual": -452280,
+     "foreign": 851542,
+     "institution": -922573,
+     "close": 18645
+    },
+    {
+     "d": "20260710",
+     "individual": 949601,
+     "foreign": -905480,
+     "institution": 36654,
+     "close": 18450
+    },
+    {
+     "d": "20260713",
+     "individual": 10913745,
+     "foreign": -1278019,
+     "institution": -10373402,
+     "close": 12510
+    },
+    {
+     "d": "20260714",
+     "individual": -5383899,
+     "foreign": 3728038,
+     "institution": 1751222,
+     "close": 13475
+    },
+    {
+     "d": "20260715",
+     "individual": -6463139,
+     "foreign": 5194476,
+     "institution": 1191320,
+     "close": 15955
+    },
+    {
+     "d": "20260716",
+     "individual": 10003640,
+     "foreign": -2897539,
+     "institution": -7313409,
+     "close": 12260
+    },
+    {
+     "d": "20260720",
+     "individual": 1152606,
+     "foreign": 9686193,
+     "institution": -10482550,
+     "close": 11190
+    },
+    {
+     "d": "20260721",
+     "individual": -3743888,
+     "foreign": 3733679,
+     "institution": -191467,
+     "close": 12085
+    },
+    {
+     "d": "20260722",
+     "individual": -394690,
+     "foreign": 692267,
+     "institution": -247715,
+     "close": 11990
+    },
+    {
+     "d": "20260723",
+     "individual": -2891091,
+     "foreign": 197393,
+     "institution": 2690349,
+     "close": 13110
+    },
+    {
+     "d": "20260724",
+     "individual": 7309266,
+     "foreign": -4074865,
+     "institution": -3504618,
+     "close": 10990
+    },
+    {
+     "d": "20260727",
+     "individual": -72147,
+     "foreign": 2433700,
+     "institution": -1773106,
+     "close": 11740
+    },
+    {
+     "d": "20260728",
+     "individual": 17058561,
+     "foreign": -6481389,
+     "institution": -10699841,
+     "close": 8440
+    },
+    {
+     "d": "20260729",
+     "individual": 13183314,
+     "foreign": -10256696,
+     "institution": -3664992,
+     "close": 6655
+    },
+    {
+     "d": "20260730",
+     "individual": 747142,
+     "foreign": 1914461,
+     "institution": -3082353,
+     "close": 5910
+    },
+    {
+     "d": "20260731",
+     "individual": -17911498,
+     "foreign": 6542392,
+     "institution": 11062674,
+     "close": 9445
+    },
+    {
+     "d": "20260803",
+     "individual": -801636,
+     "foreign": 301473,
+     "institution": -304653,
+     "close": 7860
+    },
+    {
+     "d": "20260804",
+     "individual": -1815025,
+     "foreign": -9331812,
+     "institution": 10972545,
+     "close": 7935
+    },
+    {
+     "d": "20260805",
+     "individual": -2585436,
+     "foreign": 1295914,
+     "institution": 1056739,
+     "close": 8840
+    },
+    {
+     "d": "20260806",
+     "individual": 2847824,
+     "foreign": -1887242,
+     "institution": -1818112,
+     "close": 7035
+    },
+    {
+     "d": "20260807",
+     "individual": 331060,
+     "foreign": 105377,
+     "institution": -688373,
+     "close": 6290
+    },
+    {
+     "d": "20260810",
+     "individual": -488102,
+     "foreign": -692197,
+     "institution": 1029308,
+     "close": 6235
+    },
+    {
+     "d": "20260811",
+     "individual": -495870,
+     "foreign": 583166,
+     "institution": -314463,
+     "close": 6305
+    },
+    {
+     "d": "20260812",
+     "individual": -1214929,
+     "foreign": 1873909,
+     "institution": -36874,
+     "close": 6945
+    },
+    {
+     "d": "20260813",
+     "individual": -2513004,
+     "foreign": 1804690,
+     "institution": 1099451,
+     "close": 7790
+    },
+    {
+     "d": "20260814",
+     "individual": -1200789,
+     "foreign": 310934,
+     "institution": 848632,
+     "close": 8320
+    },
+    {
+     "d": "20260818",
+     "individual": -2046673,
+     "foreign": 938090,
+     "institution": 1376952,
+     "close": 8445
+    },
+    {
+     "d": "20260819",
+     "individual": 4610798,
+     "foreign": -1953177,
+     "institution": -2950876,
+     "close": 6875
+    },
+    {
+     "d": "20260820",
+     "individual": -2812550,
+     "foreign": 1117971,
+     "institution": 2066627,
+     "close": 8535
+    },
+    {
+     "d": "20260821",
+     "individual": -1259295,
+     "foreign": 704801,
+     "institution": 785096,
+     "close": 9005
+    },
+    {
+     "d": "20260824",
+     "individual": -414562,
+     "foreign": 624439,
+     "institution": -246769,
+     "close": 8400
+    },
+    {
+     "d": "20260825",
+     "individual": 1886802,
+     "foreign": -1006026,
+     "institution": -1452436,
+     "close": 8485
+    },
+    {
+     "d": "20260826",
+     "individual": -820696,
+     "foreign": 1091261,
+     "institution": -129449,
+     "close": 8545
+    },
+    {
+     "d": "20260827",
+     "individual": -1405609,
+     "foreign": 1099330,
+     "institution": 408584,
+     "close": 8910
+    },
+    {
+     "d": "20260828",
+     "individual": 836185,
+     "foreign": 278119,
+     "institution": -926830,
+     "close": 8170
+    },
+    {
+     "d": "20260831",
+     "individual": -1180459,
+     "foreign": 786177,
+     "institution": 85330,
+     "close": 8340
+    },
+    {
+     "d": "20260901",
+     "individual": -817788,
+     "foreign": 1026724,
+     "institution": -151444,
+     "close": 8575
+    },
+    {
+     "d": "20260902",
+     "individual": 2045265,
+     "foreign": -1369373,
+     "institution": -852913,
+     "close": 7755
+    },
+    {
+     "d": "20260903",
+     "individual": -338605,
+     "foreign": 747049,
+     "institution": -277616,
+     "close": 7550
+    },
+    {
+     "d": "20260904",
+     "individual": -2112554,
+     "foreign": 879343,
+     "institution": 1256863,
+     "close": 8060
+    },
+    {
+     "d": "20260907",
+     "individual": -4162512,
+     "foreign": 3616122,
+     "institution": 1020260,
+     "close": 9305
+    },
+    {
+     "d": "20260908",
+     "individual": -2649593,
+     "foreign": 629782,
+     "institution": 2069271,
+     "close": 9460
+    },
+    {
+     "d": "20260909",
+     "individual": -2613698,
+     "foreign": 1274146,
+     "institution": 1385577,
+     "close": 10175
+    },
+    {
+     "d": "20260910",
+     "individual": -239989,
+     "foreign": 222765,
+     "institution": -283551,
+     "close": 10150
+    },
+    {
+     "d": "20260911",
+     "individual": 1764963,
+     "foreign": -770921,
+     "institution": -1061899,
+     "close": 9740
+    },
+    {
+     "d": "20260914",
+     "individual": 3442574,
+     "foreign": -1811347,
+     "institution": -2096418,
+     "close": 8405
+    },
+    {
+     "d": "20260915",
+     "individual": 711519,
+     "foreign": -112251,
+     "institution": -636616,
+     "close": 8385
+    },
+    {
+     "d": "20260916",
+     "individual": -924508,
+     "foreign": 1418741,
+     "institution": -208654,
+     "close": 9050
+    },
+    {
+     "d": "20260917",
+     "individual": 77334,
+     "foreign": 475257,
+     "institution": -551319,
+     "close": 8895
+    },
+    {
+     "d": "20260918",
+     "individual": -2230050,
+     "foreign": 2147021,
+     "institution": 346306,
+     "close": 9945
+    },
+    {
+     "d": "20260921",
+     "individual": -632071,
+     "foreign": 789186,
+     "institution": 42017,
+     "close": 10165
+    },
+    {
+     "d": "20260922",
+     "individual": -1901682,
+     "foreign": 2151592,
+     "institution": -221428,
+     "close": 9830
+    },
+    {
+     "d": "20260923",
+     "individual": 166514,
+     "foreign": -52667,
+     "institution": -203370,
+     "close": 10095
+    },
+    {
+     "d": "20260928",
+     "individual": 1314572,
+     "foreign": -929188,
+     "institution": -946944,
+     "close": 9120
+    },
+    {
+     "d": "20260929",
+     "individual": 893165,
+     "foreign": -195306,
+     "institution": -853636,
+     "close": 9055
+    },
+    {
+     "d": "20260930",
+     "individual": -110485,
+     "foreign": 684197,
+     "institution": -340998,
+     "close": 9200
+    },
+    {
+     "d": "20261001",
+     "individual": -608447,
+     "foreign": 723452,
+     "institution": -16312,
+     "close": 9715
+    },
+    {
+     "d": "20261002",
+     "individual": -550785,
+     "foreign": 860476,
+     "institution": -335755,
+     "close": 9840
+    },
+    {
+     "d": "20261006",
+     "individual": 1209017,
+     "foreign": -846138,
+     "institution": -522367,
+     "close": 9125
+    },
+    {
+     "d": "20261007",
+     "individual": 1120323,
+     "foreign": -240984,
+     "institution": -955998,
+     "close": 8615
+    },
+    {
+     "d": "20261008",
+     "individual": 692341,
+     "foreign": -326689,
+     "institution": -429058,
+     "close": 8245
+    },
+    {
+     "d": "20261012",
+     "individual": 1415484,
+     "foreign": -768404,
+     "institution": -743121,
+     "close": 7395
+    },
+    {
+     "d": "20261013",
+     "individual": 3176274,
+     "foreign": -549381,
+     "institution": -2897814,
+     "close": 5905
+    },
+    {
+     "d": "20261014",
+     "individual": 244967,
+     "foreign": 865513,
+     "institution": -1117124,
+     "close": 5740
+    },
+    {
+     "d": "20261015",
+     "individual": 2719596,
+     "foreign": -895553,
+     "institution": -1709731,
+     "close": 4470
+    },
+    {
+     "d": "20261016",
+     "individual": 688614,
+     "foreign": 1361824,
+     "institution": -1424023,
+     "close": 4500
+    },
+    {
+     "d": "20261019",
+     "individual": 267384,
+     "foreign": -595119,
+     "institution": -345793,
+     "close": 4575
+    },
+    {
+     "d": "20261020",
+     "individual": 503571,
+     "foreign": -465795,
+     "institution": 114880,
+     "close": 4125
+    },
+    {
+     "d": "20261021",
+     "individual": -400555,
+     "foreign": 344765,
+     "institution": 562305,
+     "close": 4635
+    },
+    {
+     "d": "20261022",
+     "individual": -68834,
+     "foreign": 160325,
+     "institution": -339631,
+     "close": 4120
+    },
+    {
+     "d": "20261023",
+     "individual": -304329,
+     "foreign": 790861,
+     "institution": -355612,
+     "close": 4500
+    },
+    {
+     "d": "20261026",
+     "individual": 349821,
+     "foreign": 146084,
+     "institution": -603314,
+     "close": 4460
+    },
+    {
+     "d": "20261027",
+     "individual": -297946,
+     "foreign": 880057,
+     "institution": -500555,
+     "close": 4940
+    },
+    {
+     "d": "20261028",
+     "individual": -2533443,
+     "foreign": 2474477,
+     "institution": 55960,
+     "close": 6005
+    },
+    {
+     "d": "20261029",
+     "individual": -3326096,
+     "foreign": 3039136,
+     "institution": 420195,
+     "close": 6305
+    },
+    {
+     "d": "20261030",
+     "individual": 429125,
+     "foreign": -318260,
+     "institution": -183265,
+     "close": 5435
+    },
+    {
+     "d": "20261102",
+     "individual": 197450,
+     "foreign": 98635,
+     "institution": -457549,
+     "close": 5850
+    },
+    {
+     "d": "20261103",
+     "individual": 1475808,
+     "foreign": -230647,
+     "institution": -1301556,
+     "close": 5235
+    },
+    {
+     "d": "20261104",
+     "individual": 574482,
+     "foreign": 1454796,
+     "institution": -1966722,
+     "close": 5240
+    },
+    {
+     "d": "20261105",
+     "individual": 2518605,
+     "foreign": -406116,
+     "institution": -2371952,
+     "close": 4270
+    },
+    {
+     "d": "20261106",
+     "individual": 1871188,
+     "foreign": 4244715,
+     "institution": -6300081,
+     "close": 3375
+    },
+    {
+     "d": "20261109",
+     "individual": -2220600,
+     "foreign": 1762404,
+     "institution": 620248,
+     "close": 3360
+    },
+    {
+     "d": "20261110",
+     "individual": -1134873,
+     "foreign": 109987,
+     "institution": 1200090,
+     "close": 3840
+    },
+    {
+     "d": "20261111",
+     "individual": -21228,
+     "foreign": 384997,
+     "institution": -238025,
+     "close": 4240
+    },
+    {
+     "d": "20261112",
+     "individual": -1212102,
+     "foreign": 1040459,
+     "institution": 296394,
+     "close": 4085
+    },
+    {
+     "d": "20261113",
+     "individual": 1309338,
+     "foreign": -291699,
+     "institution": -985832,
+     "close": 3860
+    },
+    {
+     "d": "20261116",
+     "individual": 2321727,
+     "foreign": -2819964,
+     "institution": -494542,
+     "close": 3250
+    },
+    {
+     "d": "20261117",
+     "individual": 324025,
+     "foreign": 1584758,
+     "institution": -1941543,
+     "close": 3120
+    },
+    {
+     "d": "20261118",
+     "individual": -1539943,
+     "foreign": 3918846,
+     "institution": -2259575,
+     "close": 3375
+    },
+    {
+     "d": "20261119",
+     "individual": -194256,
+     "foreign": 898887,
+     "institution": -647255,
+     "close": 3610
+    },
+    {
+     "d": "20261120",
+     "individual": 1124221,
+     "foreign": -613704,
+     "institution": -674882,
+     "close": 3185
+    },
+    {
+     "d": "20261123",
+     "individual": 1524444,
+     "foreign": 604765,
+     "institution": -2262366,
+     "close": 3025
+    },
+    {
+     "d": "20261124",
+     "individual": -2394328,
+     "foreign": 2603274,
+     "institution": -94770,
+     "close": 3410
+    },
+    {
+     "d": "20261125",
+     "individual": 2401443,
+     "foreign": -1662074,
+     "institution": -1042395,
+     "close": 2670
+    },
+    {
+     "d": "20261126",
+     "individual": -319229,
+     "foreign": 1613277,
+     "institution": -1971928,
+     "close": 2795
+    },
+    {
+     "d": "20261127",
+     "individual": -2544792,
+     "foreign": 2745196,
+     "institution": -162263,
+     "close": 3160
+    },
+    {
+     "d": "20261130",
+     "individual": -1432688,
+     "foreign": 2245072,
+     "institution": -483249,
+     "close": 3750
+    },
+    {
+     "d": "20261201",
+     "individual": -3558942,
+     "foreign": 4532544,
+     "institution": 76591,
+     "close": 4020
+    },
+    {
+     "d": "20261202",
+     "individual": -837310,
+     "foreign": 2643707,
+     "institution": -1583728,
+     "close": 4190
+    },
+    {
+     "d": "20261203",
+     "individual": -1234395,
+     "foreign": 2317733,
+     "institution": -1073588,
+     "close": 4520
+    },
+    {
+     "d": "20261204",
+     "individual": -1929953,
+     "foreign": 2626138,
+     "institution": -839243,
+     "close": 3945
+    },
+    {
+     "d": "20261207",
+     "individual": 680893,
+     "foreign": -1655951,
+     "institution": 864980,
+     "close": 3815
+    },
+    {
+     "d": "20261208",
+     "individual": 973859,
+     "foreign": -431615,
+     "institution": -552632,
+     "close": 4035
+    },
+    {
+     "d": "20261209",
+     "individual": 327020,
+     "foreign": -959247,
+     "institution": 557614,
+     "close": 3785
+    },
+    {
+     "d": "20261210",
+     "individual": -508479,
+     "foreign": 974694,
+     "institution": -951330,
+     "close": 4030
+    },
+    {
+     "d": "20261211",
+     "individual": 3300562,
+     "foreign": 116619,
+     "institution": -4256977,
+     "close": 3375
+    },
+    {
+     "d": "20261214",
+     "individual": -1120793,
+     "foreign": 1136950,
+     "institution": 192421,
+     "close": 3510
     }
    ]
   },
@@ -6168,777 +6217,13 @@
      "foreign": -344536,
      "institution": -140774,
      "close": 4415
-    }
-   ]
-  },
-  {
-   "code": "123320",
-   "name": "TIGER 레버리지",
-   "kind": "etf",
-   "group": "index_lev",
-   "series": [
-    {
-     "d": "20260706",
-     "individual": 14094,
-     "foreign": -7939,
-     "institution": -6140,
-     "close": 177125
-    },
-    {
-     "d": "20260707",
-     "individual": 75425,
-     "foreign": 149,
-     "institution": -75557,
-     "close": 159080
-    },
-    {
-     "d": "20260708",
-     "individual": 2137,
-     "foreign": 590,
-     "institution": -529,
-     "close": 141650
-    },
-    {
-     "d": "20260709",
-     "individual": -8560,
-     "foreign": 26468,
-     "institution": -20480,
-     "close": 144005
-    },
-    {
-     "d": "20260710",
-     "individual": -23177,
-     "foreign": 44857,
-     "institution": -34769,
-     "close": 150005
-    },
-    {
-     "d": "20260713",
-     "individual": 39714,
-     "foreign": -49562,
-     "institution": 9631,
-     "close": 120000
-    },
-    {
-     "d": "20260714",
-     "individual": -24622,
-     "foreign": -26956,
-     "institution": 63755,
-     "close": 123755
-    },
-    {
-     "d": "20260715",
-     "individual": -37243,
-     "foreign": -10254,
-     "institution": 35169,
-     "close": 139205
-    },
-    {
-     "d": "20260716",
-     "individual": 30518,
-     "foreign": -1338,
-     "institution": -19345,
-     "close": 120015
-    },
-    {
-     "d": "20260720",
-     "individual": 18187,
-     "foreign": 23241,
-     "institution": -40271,
-     "close": 109495
-    },
-    {
-     "d": "20260721",
-     "individual": -13667,
-     "foreign": 1824,
-     "institution": 11842,
-     "close": 118280
-    },
-    {
-     "d": "20260722",
-     "individual": 2255,
-     "foreign": -5845,
-     "institution": 7263,
-     "close": 118965
-    },
-    {
-     "d": "20260723",
-     "individual": -20565,
-     "foreign": 34292,
-     "institution": -13622,
-     "close": 129215
-    },
-    {
-     "d": "20260724",
-     "individual": 46568,
-     "foreign": -79116,
-     "institution": 31965,
-     "close": 113815
-    },
-    {
-     "d": "20260727",
-     "individual": 7498,
-     "foreign": -2268,
-     "institution": -4006,
-     "close": 116540
-    },
-    {
-     "d": "20260728",
-     "individual": 90380,
-     "foreign": -1125,
-     "institution": -90240,
-     "close": 90815
-    },
-    {
-     "d": "20260729",
-     "individual": 40138,
-     "foreign": 619,
-     "institution": -51807,
-     "close": 79225
-    },
-    {
-     "d": "20260730",
-     "individual": 6574,
-     "foreign": -94857,
-     "institution": 95848,
-     "close": 76215
-    },
-    {
-     "d": "20260731",
-     "individual": -116734,
-     "foreign": 88556,
-     "institution": 32378,
-     "close": 107805
-    },
-    {
-     "d": "20260803",
-     "individual": 47923,
-     "foreign": 6568,
-     "institution": -58072,
-     "close": 93820
-    },
-    {
-     "d": "20260804",
-     "individual": 6393,
-     "foreign": 69677,
-     "institution": -76392,
-     "close": 96150
-    },
-    {
-     "d": "20260805",
-     "individual": -25086,
-     "foreign": 64293,
-     "institution": -38380,
-     "close": 103760
-    },
-    {
-     "d": "20260806",
-     "individual": 55780,
-     "foreign": -25732,
-     "institution": -30743,
-     "close": 93070
-    },
-    {
-     "d": "20260807",
-     "individual": 8973,
-     "foreign": 89423,
-     "institution": -96644,
-     "close": 91455
-    },
-    {
-     "d": "20260810",
-     "individual": 2882,
-     "foreign": 42052,
-     "institution": -45853,
-     "close": 91560
-    },
-    {
-     "d": "20260811",
-     "individual": -13249,
-     "foreign": -19355,
-     "institution": 32326,
-     "close": 93405
-    },
-    {
-     "d": "20260812",
-     "individual": -26790,
-     "foreign": 32627,
-     "institution": -2160,
-     "close": 101180
-    },
-    {
-     "d": "20260813",
-     "individual": -16952,
-     "foreign": 50081,
-     "institution": -33142,
-     "close": 108885
-    },
-    {
-     "d": "20260814",
-     "individual": -28696,
-     "foreign": 32519,
-     "institution": -6579,
-     "close": 114535
-    },
-    {
-     "d": "20260818",
-     "individual": 3578,
-     "foreign": -29597,
-     "institution": 19589,
-     "close": 111340
-    },
-    {
-     "d": "20260819",
-     "individual": 49351,
-     "foreign": -6717,
-     "institution": -43895,
-     "close": 97645
-    },
-    {
-     "d": "20260820",
-     "individual": -47420,
-     "foreign": 103416,
-     "institution": -45378,
-     "close": 109555
-    },
-    {
-     "d": "20260821",
-     "individual": -21535,
-     "foreign": 98977,
-     "institution": -75203,
-     "close": 113190
-    },
-    {
-     "d": "20260824",
-     "individual": 21941,
-     "foreign": -13330,
-     "institution": -8369,
-     "close": 104925
-    },
-    {
-     "d": "20260825",
-     "individual": 8301,
-     "foreign": -22018,
-     "institution": 13772,
-     "close": 106205
-    },
-    {
-     "d": "20260826",
-     "individual": -19632,
-     "foreign": 14046,
-     "institution": 5909,
-     "close": 108325
-    },
-    {
-     "d": "20260827",
-     "individual": -7633,
-     "foreign": 10007,
-     "institution": -2270,
-     "close": 111125
-    },
-    {
-     "d": "20260828",
-     "individual": 13004,
-     "foreign": 15965,
-     "institution": -28865,
-     "close": 107090
-    },
-    {
-     "d": "20260831",
-     "individual": -6718,
-     "foreign": 10194,
-     "institution": -3478,
-     "close": 107850
-    },
-    {
-     "d": "20260901",
-     "individual": -4754,
-     "foreign": 2581,
-     "institution": 1601,
-     "close": 108555
-    },
-    {
-     "d": "20260902",
-     "individual": 43341,
-     "foreign": -30739,
-     "institution": -12763,
-     "close": 99705
-    },
-    {
-     "d": "20260903",
-     "individual": -11988,
-     "foreign": 14673,
-     "institution": -3077,
-     "close": 99865
-    },
-    {
-     "d": "20260904",
-     "individual": -23902,
-     "foreign": 32598,
-     "institution": -7103,
-     "close": 103880
-    },
-    {
-     "d": "20260907",
-     "individual": -48055,
-     "foreign": 38443,
-     "institution": 9658,
-     "close": 114000
-    },
-    {
-     "d": "20260908",
-     "individual": -28678,
-     "foreign": 16408,
-     "institution": 12231,
-     "close": 113090
-    },
-    {
-     "d": "20260909",
-     "individual": -8840,
-     "foreign": -24815,
-     "institution": 34092,
-     "close": 116580
-    },
-    {
-     "d": "20260910",
-     "individual": 572,
-     "foreign": -24224,
-     "institution": 24335,
-     "close": 115915
-    },
-    {
-     "d": "20260911",
-     "individual": 15152,
-     "foreign": 17953,
-     "institution": -33489,
-     "close": 111010
-    },
-    {
-     "d": "20260914",
-     "individual": 28622,
-     "foreign": 12649,
-     "institution": -41613,
-     "close": 102940
-    },
-    {
-     "d": "20260915",
-     "individual": 19831,
-     "foreign": 43334,
-     "institution": -63179,
-     "close": 100650
-    },
-    {
-     "d": "20260916",
-     "individual": -10885,
-     "foreign": 18859,
-     "institution": -7970,
-     "close": 104555
-    },
-    {
-     "d": "20260917",
-     "individual": 1939,
-     "foreign": -15800,
-     "institution": 13836,
-     "close": 104330
-    },
-    {
-     "d": "20260918",
-     "individual": -20173,
-     "foreign": 12513,
-     "institution": 7732,
-     "close": 110305
-    },
-    {
-     "d": "20260921",
-     "individual": -19916,
-     "foreign": 8829,
-     "institution": 11690,
-     "close": 115010
-    },
-    {
-     "d": "20260922",
-     "individual": -1709,
-     "foreign": -6302,
-     "institution": 7999,
-     "close": 115475
-    },
-    {
-     "d": "20260923",
-     "individual": -7617,
-     "foreign": 14002,
-     "institution": -6433,
-     "close": 117925
-    },
-    {
-     "d": "20260928",
-     "individual": 29019,
-     "foreign": -32603,
-     "institution": 2276,
-     "close": 110580
-    },
-    {
-     "d": "20260929",
-     "individual": 8000,
-     "foreign": -12746,
-     "institution": 5251,
-     "close": 111315
-    },
-    {
-     "d": "20260930",
-     "individual": 4373,
-     "foreign": 409,
-     "institution": -4163,
-     "close": 110425
-    },
-    {
-     "d": "20261001",
-     "individual": -15414,
-     "foreign": 68221,
-     "institution": -52820,
-     "close": 114150
-    },
-    {
-     "d": "20261002",
-     "individual": -20294,
-     "foreign": 56100,
-     "institution": -35905,
-     "close": 115400
-    },
-    {
-     "d": "20261006",
-     "individual": 28379,
-     "foreign": 2364,
-     "institution": -30588,
-     "close": 112845
-    },
-    {
-     "d": "20261007",
-     "individual": 17150,
-     "foreign": -33885,
-     "institution": 16721,
-     "close": 108305
-    },
-    {
-     "d": "20261008",
-     "individual": 38950,
-     "foreign": 15043,
-     "institution": -54498,
-     "close": 102510
-    },
-    {
-     "d": "20261012",
-     "individual": 46039,
-     "foreign": 813,
-     "institution": -47601,
-     "close": 94585
-    },
-    {
-     "d": "20261013",
-     "individual": 74858,
-     "foreign": -12748,
-     "institution": -64288,
-     "close": 82630
-    },
-    {
-     "d": "20261014",
-     "individual": 16525,
-     "foreign": 11575,
-     "institution": -28101,
-     "close": 81780
-    },
-    {
-     "d": "20261015",
-     "individual": 112884,
-     "foreign": -27834,
-     "institution": -85344,
-     "close": 68365
-    },
-    {
-     "d": "20261016",
-     "individual": 12759,
-     "foreign": 54973,
-     "institution": -68731,
-     "close": 71050
-    },
-    {
-     "d": "20261019",
-     "individual": -6625,
-     "foreign": 177121,
-     "institution": -169901,
-     "close": 72705
-    },
-    {
-     "d": "20261020",
-     "individual": 18344,
-     "foreign": 6032,
-     "institution": -23981,
-     "close": 67770
-    },
-    {
-     "d": "20261021",
-     "individual": -29242,
-     "foreign": 36840,
-     "institution": -7597,
-     "close": 72395
-    },
-    {
-     "d": "20261022",
-     "individual": 38835,
-     "foreign": -1405,
-     "institution": -37449,
-     "close": 67335
-    },
-    {
-     "d": "20261023",
-     "individual": -17227,
-     "foreign": 15536,
-     "institution": 954,
-     "close": 68040
-    },
-    {
-     "d": "20261026",
-     "individual": 6592,
-     "foreign": 10962,
-     "institution": -17206,
-     "close": 66110
-    },
-    {
-     "d": "20261027",
-     "individual": -18249,
-     "foreign": 50980,
-     "institution": -32953,
-     "close": 70445
-    },
-    {
-     "d": "20261028",
-     "individual": -42205,
-     "foreign": -36469,
-     "institution": 78481,
-     "close": 81175
-    },
-    {
-     "d": "20261029",
-     "individual": -8172,
-     "foreign": 20766,
-     "institution": -11828,
-     "close": 79290
-    },
-    {
-     "d": "20261030",
-     "individual": 38415,
-     "foreign": -67844,
-     "institution": 29415,
-     "close": 73180
-    },
-    {
-     "d": "20261102",
-     "individual": -12875,
-     "foreign": 15026,
-     "institution": -2203,
-     "close": 76535
-    },
-    {
-     "d": "20261103",
-     "individual": 37227,
-     "foreign": -34059,
-     "institution": -3211,
-     "close": 70705
-    },
-    {
-     "d": "20261104",
-     "individual": 6462,
-     "foreign": 63951,
-     "institution": -70624,
-     "close": 71060
-    },
-    {
-     "d": "20261105",
-     "individual": 85265,
-     "foreign": -50550,
-     "institution": -34592,
-     "close": 63160
-    },
-    {
-     "d": "20261106",
-     "individual": 47427,
-     "foreign": -61850,
-     "institution": 13178,
-     "close": 54840
-    },
-    {
-     "d": "20261109",
-     "individual": -11691,
-     "foreign": -43516,
-     "institution": 57562,
-     "close": 54045
-    },
-    {
-     "d": "20261110",
-     "individual": -26840,
-     "foreign": 7940,
-     "institution": 19015,
-     "close": 58900
-    },
-    {
-     "d": "20261111",
-     "individual": -5450,
-     "foreign": -459,
-     "institution": 6216,
-     "close": 62470
-    },
-    {
-     "d": "20261112",
-     "individual": -7305,
-     "foreign": -19239,
-     "institution": 26194,
-     "close": 62085
-    },
-    {
-     "d": "20261113",
-     "individual": 14011,
-     "foreign": -5754,
-     "institution": -8976,
-     "close": 60340
-    },
-    {
-     "d": "20261116",
-     "individual": 17569,
-     "foreign": -8310,
-     "institution": -9613,
-     "close": 55490
-    },
-    {
-     "d": "20261117",
-     "individual": 22695,
-     "foreign": -10658,
-     "institution": -12187,
-     "close": 52740
-    },
-    {
-     "d": "20261118",
-     "individual": -8714,
-     "foreign": 17733,
-     "institution": -9019,
-     "close": 54955
-    },
-    {
-     "d": "20261119",
-     "individual": 907,
-     "foreign": -3035,
-     "institution": 1828,
-     "close": 56535
-    },
-    {
-     "d": "20261120",
-     "individual": 38697,
-     "foreign": -11728,
-     "institution": -27006,
-     "close": 50495
-    },
-    {
-     "d": "20261123",
-     "individual": 46836,
-     "foreign": -44684,
-     "institution": -2449,
-     "close": 47130
-    },
-    {
-     "d": "20261124",
-     "individual": -63591,
-     "foreign": 169692,
-     "institution": -105719,
-     "close": 53390
-    },
-    {
-     "d": "20261125",
-     "individual": 44492,
-     "foreign": 25579,
-     "institution": -71659,
-     "close": 45800
-    },
-    {
-     "d": "20261126",
-     "individual": -2192,
-     "foreign": 51102,
-     "institution": -50409,
-     "close": 46190
-    },
-    {
-     "d": "20261127",
-     "individual": -22952,
-     "foreign": 44234,
-     "institution": -18371,
-     "close": 50295
-    },
-    {
-     "d": "20261130",
-     "individual": -39106,
-     "foreign": 14823,
-     "institution": 24307,
-     "close": 56800
-    },
-    {
-     "d": "20261201",
-     "individual": -29672,
-     "foreign": 56370,
-     "institution": -26606,
-     "close": 58750
-    },
-    {
-     "d": "20261202",
-     "individual": -18092,
-     "foreign": 9176,
-     "institution": 8923,
-     "close": 60215
-    },
-    {
-     "d": "20261203",
-     "individual": -33869,
-     "foreign": 13276,
-     "institution": 20861,
-     "close": 64175
-    },
-    {
-     "d": "20261204",
-     "individual": 1904,
-     "foreign": -17375,
-     "institution": 15115,
-     "close": 57535
-    },
-    {
-     "d": "20261207",
-     "individual": 8286,
-     "foreign": 8858,
-     "institution": -17744,
-     "close": 56705
-    },
-    {
-     "d": "20261208",
-     "individual": 6858,
-     "foreign": 26934,
-     "institution": -33781,
-     "close": 58760
-    },
-    {
-     "d": "20261209",
-     "individual": 4045,
-     "foreign": -20269,
-     "institution": 16019,
-     "close": 56900
-    },
-    {
-     "d": "20261210",
-     "individual": -7716,
-     "foreign": 33355,
-     "institution": -25313,
-     "close": 59285
     },
     {
-     "d": "20261211",
-     "individual": 62814,
-     "foreign": -40678,
-     "institution": -24255,
-     "close": 52285
+     "d": "20261214",
+     "individual": 399619,
+     "foreign": -1257402,
+     "institution": 862425,
+     "close": 4390
     }
    ]
   },
@@ -7710,6 +6995,791 @@
      "foreign": 429381,
      "institution": -1139009,
      "close": 4470
+    },
+    {
+     "d": "20261214",
+     "individual": -363089,
+     "foreign": 470072,
+     "institution": -80763,
+     "close": 4830
+    }
+   ]
+  },
+  {
+   "code": "123320",
+   "name": "TIGER 레버리지",
+   "kind": "etf",
+   "group": "index_lev",
+   "series": [
+    {
+     "d": "20260706",
+     "individual": 14094,
+     "foreign": -7939,
+     "institution": -6140,
+     "close": 177125
+    },
+    {
+     "d": "20260707",
+     "individual": 75425,
+     "foreign": 149,
+     "institution": -75557,
+     "close": 159080
+    },
+    {
+     "d": "20260708",
+     "individual": 2137,
+     "foreign": 590,
+     "institution": -529,
+     "close": 141650
+    },
+    {
+     "d": "20260709",
+     "individual": -8560,
+     "foreign": 26468,
+     "institution": -20480,
+     "close": 144005
+    },
+    {
+     "d": "20260710",
+     "individual": -23177,
+     "foreign": 44857,
+     "institution": -34769,
+     "close": 150005
+    },
+    {
+     "d": "20260713",
+     "individual": 39714,
+     "foreign": -49562,
+     "institution": 9631,
+     "close": 120000
+    },
+    {
+     "d": "20260714",
+     "individual": -24622,
+     "foreign": -26956,
+     "institution": 63755,
+     "close": 123755
+    },
+    {
+     "d": "20260715",
+     "individual": -37243,
+     "foreign": -10254,
+     "institution": 35169,
+     "close": 139205
+    },
+    {
+     "d": "20260716",
+     "individual": 30518,
+     "foreign": -1338,
+     "institution": -19345,
+     "close": 120015
+    },
+    {
+     "d": "20260720",
+     "individual": 18187,
+     "foreign": 23241,
+     "institution": -40271,
+     "close": 109495
+    },
+    {
+     "d": "20260721",
+     "individual": -13667,
+     "foreign": 1824,
+     "institution": 11842,
+     "close": 118280
+    },
+    {
+     "d": "20260722",
+     "individual": 2255,
+     "foreign": -5845,
+     "institution": 7263,
+     "close": 118965
+    },
+    {
+     "d": "20260723",
+     "individual": -20565,
+     "foreign": 34292,
+     "institution": -13622,
+     "close": 129215
+    },
+    {
+     "d": "20260724",
+     "individual": 46568,
+     "foreign": -79116,
+     "institution": 31965,
+     "close": 113815
+    },
+    {
+     "d": "20260727",
+     "individual": 7498,
+     "foreign": -2268,
+     "institution": -4006,
+     "close": 116540
+    },
+    {
+     "d": "20260728",
+     "individual": 90380,
+     "foreign": -1125,
+     "institution": -90240,
+     "close": 90815
+    },
+    {
+     "d": "20260729",
+     "individual": 40138,
+     "foreign": 619,
+     "institution": -51807,
+     "close": 79225
+    },
+    {
+     "d": "20260730",
+     "individual": 6574,
+     "foreign": -94857,
+     "institution": 95848,
+     "close": 76215
+    },
+    {
+     "d": "20260731",
+     "individual": -116734,
+     "foreign": 88556,
+     "institution": 32378,
+     "close": 107805
+    },
+    {
+     "d": "20260803",
+     "individual": 47923,
+     "foreign": 6568,
+     "institution": -58072,
+     "close": 93820
+    },
+    {
+     "d": "20260804",
+     "individual": 6393,
+     "foreign": 69677,
+     "institution": -76392,
+     "close": 96150
+    },
+    {
+     "d": "20260805",
+     "individual": -25086,
+     "foreign": 64293,
+     "institution": -38380,
+     "close": 103760
+    },
+    {
+     "d": "20260806",
+     "individual": 55780,
+     "foreign": -25732,
+     "institution": -30743,
+     "close": 93070
+    },
+    {
+     "d": "20260807",
+     "individual": 8973,
+     "foreign": 89423,
+     "institution": -96644,
+     "close": 91455
+    },
+    {
+     "d": "20260810",
+     "individual": 2882,
+     "foreign": 42052,
+     "institution": -45853,
+     "close": 91560
+    },
+    {
+     "d": "20260811",
+     "individual": -13249,
+     "foreign": -19355,
+     "institution": 32326,
+     "close": 93405
+    },
+    {
+     "d": "20260812",
+     "individual": -26790,
+     "foreign": 32627,
+     "institution": -2160,
+     "close": 101180
+    },
+    {
+     "d": "20260813",
+     "individual": -16952,
+     "foreign": 50081,
+     "institution": -33142,
+     "close": 108885
+    },
+    {
+     "d": "20260814",
+     "individual": -28696,
+     "foreign": 32519,
+     "institution": -6579,
+     "close": 114535
+    },
+    {
+     "d": "20260818",
+     "individual": 3578,
+     "foreign": -29597,
+     "institution": 19589,
+     "close": 111340
+    },
+    {
+     "d": "20260819",
+     "individual": 49351,
+     "foreign": -6717,
+     "institution": -43895,
+     "close": 97645
+    },
+    {
+     "d": "20260820",
+     "individual": -47420,
+     "foreign": 103416,
+     "institution": -45378,
+     "close": 109555
+    },
+    {
+     "d": "20260821",
+     "individual": -21535,
+     "foreign": 98977,
+     "institution": -75203,
+     "close": 113190
+    },
+    {
+     "d": "20260824",
+     "individual": 21941,
+     "foreign": -13330,
+     "institution": -8369,
+     "close": 104925
+    },
+    {
+     "d": "20260825",
+     "individual": 8301,
+     "foreign": -22018,
+     "institution": 13772,
+     "close": 106205
+    },
+    {
+     "d": "20260826",
+     "individual": -19632,
+     "foreign": 14046,
+     "institution": 5909,
+     "close": 108325
+    },
+    {
+     "d": "20260827",
+     "individual": -7633,
+     "foreign": 10007,
+     "institution": -2270,
+     "close": 111125
+    },
+    {
+     "d": "20260828",
+     "individual": 13004,
+     "foreign": 15965,
+     "institution": -28865,
+     "close": 107090
+    },
+    {
+     "d": "20260831",
+     "individual": -6718,
+     "foreign": 10194,
+     "institution": -3478,
+     "close": 107850
+    },
+    {
+     "d": "20260901",
+     "individual": -4754,
+     "foreign": 2581,
+     "institution": 1601,
+     "close": 108555
+    },
+    {
+     "d": "20260902",
+     "individual": 43341,
+     "foreign": -30739,
+     "institution": -12763,
+     "close": 99705
+    },
+    {
+     "d": "20260903",
+     "individual": -11988,
+     "foreign": 14673,
+     "institution": -3077,
+     "close": 99865
+    },
+    {
+     "d": "20260904",
+     "individual": -23902,
+     "foreign": 32598,
+     "institution": -7103,
+     "close": 103880
+    },
+    {
+     "d": "20260907",
+     "individual": -48055,
+     "foreign": 38443,
+     "institution": 9658,
+     "close": 114000
+    },
+    {
+     "d": "20260908",
+     "individual": -28678,
+     "foreign": 16408,
+     "institution": 12231,
+     "close": 113090
+    },
+    {
+     "d": "20260909",
+     "individual": -8840,
+     "foreign": -24815,
+     "institution": 34092,
+     "close": 116580
+    },
+    {
+     "d": "20260910",
+     "individual": 572,
+     "foreign": -24224,
+     "institution": 24335,
+     "close": 115915
+    },
+    {
+     "d": "20260911",
+     "individual": 15152,
+     "foreign": 17953,
+     "institution": -33489,
+     "close": 111010
+    },
+    {
+     "d": "20260914",
+     "individual": 28622,
+     "foreign": 12649,
+     "institution": -41613,
+     "close": 102940
+    },
+    {
+     "d": "20260915",
+     "individual": 19831,
+     "foreign": 43334,
+     "institution": -63179,
+     "close": 100650
+    },
+    {
+     "d": "20260916",
+     "individual": -10885,
+     "foreign": 18859,
+     "institution": -7970,
+     "close": 104555
+    },
+    {
+     "d": "20260917",
+     "individual": 1939,
+     "foreign": -15800,
+     "institution": 13836,
+     "close": 104330
+    },
+    {
+     "d": "20260918",
+     "individual": -20173,
+     "foreign": 12513,
+     "institution": 7732,
+     "close": 110305
+    },
+    {
+     "d": "20260921",
+     "individual": -19916,
+     "foreign": 8829,
+     "institution": 11690,
+     "close": 115010
+    },
+    {
+     "d": "20260922",
+     "individual": -1709,
+     "foreign": -6302,
+     "institution": 7999,
+     "close": 115475
+    },
+    {
+     "d": "20260923",
+     "individual": -7617,
+     "foreign": 14002,
+     "institution": -6433,
+     "close": 117925
+    },
+    {
+     "d": "20260928",
+     "individual": 29019,
+     "foreign": -32603,
+     "institution": 2276,
+     "close": 110580
+    },
+    {
+     "d": "20260929",
+     "individual": 8000,
+     "foreign": -12746,
+     "institution": 5251,
+     "close": 111315
+    },
+    {
+     "d": "20260930",
+     "individual": 4373,
+     "foreign": 409,
+     "institution": -4163,
+     "close": 110425
+    },
+    {
+     "d": "20261001",
+     "individual": -15414,
+     "foreign": 68221,
+     "institution": -52820,
+     "close": 114150
+    },
+    {
+     "d": "20261002",
+     "individual": -20294,
+     "foreign": 56100,
+     "institution": -35905,
+     "close": 115400
+    },
+    {
+     "d": "20261006",
+     "individual": 28379,
+     "foreign": 2364,
+     "institution": -30588,
+     "close": 112845
+    },
+    {
+     "d": "20261007",
+     "individual": 17150,
+     "foreign": -33885,
+     "institution": 16721,
+     "close": 108305
+    },
+    {
+     "d": "20261008",
+     "individual": 38950,
+     "foreign": 15043,
+     "institution": -54498,
+     "close": 102510
+    },
+    {
+     "d": "20261012",
+     "individual": 46039,
+     "foreign": 813,
+     "institution": -47601,
+     "close": 94585
+    },
+    {
+     "d": "20261013",
+     "individual": 74858,
+     "foreign": -12748,
+     "institution": -64288,
+     "close": 82630
+    },
+    {
+     "d": "20261014",
+     "individual": 16525,
+     "foreign": 11575,
+     "institution": -28101,
+     "close": 81780
+    },
+    {
+     "d": "20261015",
+     "individual": 112884,
+     "foreign": -27834,
+     "institution": -85344,
+     "close": 68365
+    },
+    {
+     "d": "20261016",
+     "individual": 12759,
+     "foreign": 54973,
+     "institution": -68731,
+     "close": 71050
+    },
+    {
+     "d": "20261019",
+     "individual": -6625,
+     "foreign": 177121,
+     "institution": -169901,
+     "close": 72705
+    },
+    {
+     "d": "20261020",
+     "individual": 18344,
+     "foreign": 6032,
+     "institution": -23981,
+     "close": 67770
+    },
+    {
+     "d": "20261021",
+     "individual": -29242,
+     "foreign": 36840,
+     "institution": -7597,
+     "close": 72395
+    },
+    {
+     "d": "20261022",
+     "individual": 38835,
+     "foreign": -1405,
+     "institution": -37449,
+     "close": 67335
+    },
+    {
+     "d": "20261023",
+     "individual": -17227,
+     "foreign": 15536,
+     "institution": 954,
+     "close": 68040
+    },
+    {
+     "d": "20261026",
+     "individual": 6592,
+     "foreign": 10962,
+     "institution": -17206,
+     "close": 66110
+    },
+    {
+     "d": "20261027",
+     "individual": -18249,
+     "foreign": 50980,
+     "institution": -32953,
+     "close": 70445
+    },
+    {
+     "d": "20261028",
+     "individual": -42205,
+     "foreign": -36469,
+     "institution": 78481,
+     "close": 81175
+    },
+    {
+     "d": "20261029",
+     "individual": -8172,
+     "foreign": 20766,
+     "institution": -11828,
+     "close": 79290
+    },
+    {
+     "d": "20261030",
+     "individual": 38415,
+     "foreign": -67844,
+     "institution": 29415,
+     "close": 73180
+    },
+    {
+     "d": "20261102",
+     "individual": -12875,
+     "foreign": 15026,
+     "institution": -2203,
+     "close": 76535
+    },
+    {
+     "d": "20261103",
+     "individual": 37227,
+     "foreign": -34059,
+     "institution": -3211,
+     "close": 70705
+    },
+    {
+     "d": "20261104",
+     "individual": 6462,
+     "foreign": 63951,
+     "institution": -70624,
+     "close": 71060
+    },
+    {
+     "d": "20261105",
+     "individual": 85265,
+     "foreign": -50550,
+     "institution": -34592,
+     "close": 63160
+    },
+    {
+     "d": "20261106",
+     "individual": 47427,
+     "foreign": -61850,
+     "institution": 13178,
+     "close": 54840
+    },
+    {
+     "d": "20261109",
+     "individual": -11691,
+     "foreign": -43516,
+     "institution": 57562,
+     "close": 54045
+    },
+    {
+     "d": "20261110",
+     "individual": -26840,
+     "foreign": 7940,
+     "institution": 19015,
+     "close": 58900
+    },
+    {
+     "d": "20261111",
+     "individual": -5450,
+     "foreign": -459,
+     "institution": 6216,
+     "close": 62470
+    },
+    {
+     "d": "20261112",
+     "individual": -7305,
+     "foreign": -19239,
+     "institution": 26194,
+     "close": 62085
+    },
+    {
+     "d": "20261113",
+     "individual": 14011,
+     "foreign": -5754,
+     "institution": -8976,
+     "close": 60340
+    },
+    {
+     "d": "20261116",
+     "individual": 17569,
+     "foreign": -8310,
+     "institution": -9613,
+     "close": 55490
+    },
+    {
+     "d": "20261117",
+     "individual": 22695,
+     "foreign": -10658,
+     "institution": -12187,
+     "close": 52740
+    },
+    {
+     "d": "20261118",
+     "individual": -8714,
+     "foreign": 17733,
+     "institution": -9019,
+     "close": 54955
+    },
+    {
+     "d": "20261119",
+     "individual": 907,
+     "foreign": -3035,
+     "institution": 1828,
+     "close": 56535
+    },
+    {
+     "d": "20261120",
+     "individual": 38697,
+     "foreign": -11728,
+     "institution": -27006,
+     "close": 50495
+    },
+    {
+     "d": "20261123",
+     "individual": 46836,
+     "foreign": -44684,
+     "institution": -2449,
+     "close": 47130
+    },
+    {
+     "d": "20261124",
+     "individual": -63591,
+     "foreign": 169692,
+     "institution": -105719,
+     "close": 53390
+    },
+    {
+     "d": "20261125",
+     "individual": 44492,
+     "foreign": 25579,
+     "institution": -71659,
+     "close": 45800
+    },
+    {
+     "d": "20261126",
+     "individual": -2192,
+     "foreign": 51102,
+     "institution": -50409,
+     "close": 46190
+    },
+    {
+     "d": "20261127",
+     "individual": -22952,
+     "foreign": 44234,
+     "institution": -18371,
+     "close": 50295
+    },
+    {
+     "d": "20261130",
+     "individual": -39106,
+     "foreign": 14823,
+     "institution": 24307,
+     "close": 56800
+    },
+    {
+     "d": "20261201",
+     "individual": -29672,
+     "foreign": 56370,
+     "institution": -26606,
+     "close": 58750
+    },
+    {
+     "d": "20261202",
+     "individual": -18092,
+     "foreign": 9176,
+     "institution": 8923,
+     "close": 60215
+    },
+    {
+     "d": "20261203",
+     "individual": -33869,
+     "foreign": 13276,
+     "institution": 20861,
+     "close": 64175
+    },
+    {
+     "d": "20261204",
+     "individual": 1904,
+     "foreign": -17375,
+     "institution": 15115,
+     "close": 57535
+    },
+    {
+     "d": "20261207",
+     "individual": 8286,
+     "foreign": 8858,
+     "institution": -17744,
+     "close": 56705
+    },
+    {
+     "d": "20261208",
+     "individual": 6858,
+     "foreign": 26934,
+     "institution": -33781,
+     "close": 58760
+    },
+    {
+     "d": "20261209",
+     "individual": 4045,
+     "foreign": -20269,
+     "institution": 16019,
+     "close": 56900
+    },
+    {
+     "d": "20261210",
+     "individual": -7716,
+     "foreign": 33355,
+     "institution": -25313,
+     "close": 59285
+    },
+    {
+     "d": "20261211",
+     "individual": 62814,
+     "foreign": -40678,
+     "institution": -24255,
+     "close": 52285
+    },
+    {
+     "d": "20261214",
+     "individual": -15123,
+     "foreign": -6275,
+     "institution": 21798,
+     "close": 53385
     }
    ]
   },
@@ -8481,6 +8551,13 @@
      "foreign": 430820,
      "institution": 1808696,
      "close": 8450
+    },
+    {
+     "d": "20261214",
+     "individual": 627056,
+     "foreign": -421754,
+     "institution": -392142,
+     "close": 8110
     }
    ]
   },
@@ -9252,777 +9329,13 @@
      "foreign": -205,
      "institution": -57177,
      "close": 3445
-    }
-   ]
-  },
-  {
-   "code": "0197W0",
-   "name": "SOL SK하이닉스단일종목레버리지",
-   "kind": "etf",
-   "group": "single_lev",
-   "series": [
-    {
-     "d": "20260706",
-     "individual": 115393,
-     "foreign": -44348,
-     "institution": -72657,
-     "close": 21105
-    },
-    {
-     "d": "20260707",
-     "individual": 236964,
-     "foreign": 9025,
-     "institution": -251637,
-     "close": 18555
-    },
-    {
-     "d": "20260708",
-     "individual": 81418,
-     "foreign": 80953,
-     "institution": -161369,
-     "close": 16380
-    },
-    {
-     "d": "20260709",
-     "individual": 625991,
-     "foreign": -83370,
-     "institution": -536933,
-     "close": 18305
-    },
-    {
-     "d": "20260710",
-     "individual": 52777,
-     "foreign": 37419,
-     "institution": -90097,
-     "close": 18200
-    },
-    {
-     "d": "20260713",
-     "individual": 1078688,
-     "foreign": -74848,
-     "institution": -1063346,
-     "close": 12465
-    },
-    {
-     "d": "20260714",
-     "individual": -179751,
-     "foreign": 130688,
-     "institution": 51261,
-     "close": 13340
-    },
-    {
-     "d": "20260715",
-     "individual": -1066099,
-     "foreign": 283136,
-     "institution": 798367,
-     "close": 15685
-    },
-    {
-     "d": "20260716",
-     "individual": 603971,
-     "foreign": -303979,
-     "institution": -328317,
-     "close": 12110
-    },
-    {
-     "d": "20260720",
-     "individual": 162703,
-     "foreign": -66787,
-     "institution": -129496,
-     "close": 11020
-    },
-    {
-     "d": "20260721",
-     "individual": -184593,
-     "foreign": 102472,
-     "institution": 79073,
-     "close": 11905
-    },
-    {
-     "d": "20260722",
-     "individual": -74907,
-     "foreign": -95811,
-     "institution": 229258,
-     "close": 11860
-    },
-    {
-     "d": "20260723",
-     "individual": -203488,
-     "foreign": 2715,
-     "institution": 186910,
-     "close": 12965
-    },
-    {
-     "d": "20260724",
-     "individual": 559541,
-     "foreign": -992,
-     "institution": -592350,
-     "close": 10815
-    },
-    {
-     "d": "20260727",
-     "individual": -86648,
-     "foreign": 8389,
-     "institution": 94475,
-     "close": 11540
-    },
-    {
-     "d": "20260728",
-     "individual": 1379140,
-     "foreign": -51430,
-     "institution": -1376173,
-     "close": 8210
-    },
-    {
-     "d": "20260729",
-     "individual": 1336923,
-     "foreign": -32947,
-     "institution": -1390040,
-     "close": 6600
-    },
-    {
-     "d": "20260730",
-     "individual": 28245,
-     "foreign": 36754,
-     "institution": -83436,
-     "close": 5790
-    },
-    {
-     "d": "20260731",
-     "individual": -1807206,
-     "foreign": 351220,
-     "institution": 1639549,
-     "close": 9260
-    },
-    {
-     "d": "20260803",
-     "individual": 8707,
-     "foreign": -2684,
-     "institution": -44399,
-     "close": 7690
-    },
-    {
-     "d": "20260804",
-     "individual": -16757,
-     "foreign": -13182,
-     "institution": -2728,
-     "close": 7865
-    },
-    {
-     "d": "20260805",
-     "individual": -110572,
-     "foreign": -43975,
-     "institution": 171917,
-     "close": 8660
-    },
-    {
-     "d": "20260806",
-     "individual": 166989,
-     "foreign": -69464,
-     "institution": -138185,
-     "close": 6910
-    },
-    {
-     "d": "20260807",
-     "individual": -53710,
-     "foreign": -44697,
-     "institution": 83111,
-     "close": 6195
-    },
-    {
-     "d": "20260810",
-     "individual": -29520,
-     "foreign": 14534,
-     "institution": 12923,
-     "close": 6145
-    },
-    {
-     "d": "20260811",
-     "individual": 3538,
-     "foreign": -84675,
-     "institution": 80288,
-     "close": 6210
-    },
-    {
-     "d": "20260812",
-     "individual": -137533,
-     "foreign": 48628,
-     "institution": 111696,
-     "close": 6890
-    },
-    {
-     "d": "20260813",
-     "individual": -199990,
-     "foreign": -30664,
-     "institution": 255088,
-     "close": 7710
-    },
-    {
-     "d": "20260814",
-     "individual": -81764,
-     "foreign": 38246,
-     "institution": 58230,
-     "close": 8200
-    },
-    {
-     "d": "20260818",
-     "individual": -154661,
-     "foreign": -48603,
-     "institution": 189344,
-     "close": 8280
-    },
-    {
-     "d": "20260819",
-     "individual": 135689,
-     "foreign": -52178,
-     "institution": -98313,
-     "close": 6740
-    },
-    {
-     "d": "20260820",
-     "individual": -186226,
-     "foreign": 11883,
-     "institution": 188689,
-     "close": 8425
-    },
-    {
-     "d": "20260821",
-     "individual": -77911,
-     "foreign": -56889,
-     "institution": 135641,
-     "close": 8890
-    },
-    {
-     "d": "20260824",
-     "individual": -1354,
-     "foreign": -51544,
-     "institution": 54955,
-     "close": 8240
-    },
-    {
-     "d": "20260825",
-     "individual": -65494,
-     "foreign": 2788,
-     "institution": 58279,
-     "close": 8360
-    },
-    {
-     "d": "20260826",
-     "individual": -62680,
-     "foreign": 21324,
-     "institution": 40027,
-     "close": 8440
-    },
-    {
-     "d": "20260827",
-     "individual": -47964,
-     "foreign": -22988,
-     "institution": 56587,
-     "close": 8800
-    },
-    {
-     "d": "20260828",
-     "individual": 14017,
-     "foreign": -12653,
-     "institution": -1748,
-     "close": 8015
-    },
-    {
-     "d": "20260831",
-     "individual": 2961,
-     "foreign": -1629,
-     "institution": 51,
-     "close": 8250
-    },
-    {
-     "d": "20260901",
-     "individual": -58416,
-     "foreign": 62227,
-     "institution": 11842,
-     "close": 8445
-    },
-    {
-     "d": "20260902",
-     "individual": 72832,
-     "foreign": 12508,
-     "institution": -95686,
-     "close": 7650
-    },
-    {
-     "d": "20260903",
-     "individual": -31905,
-     "foreign": -1443,
-     "institution": 32648,
-     "close": 7410
-    },
-    {
-     "d": "20260904",
-     "individual": -54028,
-     "foreign": 39871,
-     "institution": 25156,
-     "close": 7940
-    },
-    {
-     "d": "20260907",
-     "individual": -113593,
-     "foreign": 8643,
-     "institution": 103962,
-     "close": 9220
-    },
-    {
-     "d": "20260908",
-     "individual": -305323,
-     "foreign": -3599,
-     "institution": 307500,
-     "close": 9345
-    },
-    {
-     "d": "20260909",
-     "individual": -53741,
-     "foreign": 102759,
-     "institution": -58800,
-     "close": 10015
-    },
-    {
-     "d": "20260910",
-     "individual": -4379,
-     "foreign": -32832,
-     "institution": 18554,
-     "close": 9985
-    },
-    {
-     "d": "20260911",
-     "individual": 11106,
-     "foreign": -42499,
-     "institution": 31393,
-     "close": 9530
-    },
-    {
-     "d": "20260914",
-     "individual": 176289,
-     "foreign": -129174,
-     "institution": -31711,
-     "close": 8275
-    },
-    {
-     "d": "20260915",
-     "individual": 10185,
-     "foreign": -10562,
-     "institution": 377,
-     "close": 8190
-    },
-    {
-     "d": "20260916",
-     "individual": -98578,
-     "foreign": 8724,
-     "institution": 90180,
-     "close": 8895
-    },
-    {
-     "d": "20260917",
-     "individual": 8190,
-     "foreign": -13777,
-     "institution": -2228,
-     "close": 8780
-    },
-    {
-     "d": "20260918",
-     "individual": -127490,
-     "foreign": 17191,
-     "institution": 118298,
-     "close": 9865
-    },
-    {
-     "d": "20260921",
-     "individual": -1279,
-     "foreign": -12640,
-     "institution": 13919,
-     "close": 10000
-    },
-    {
-     "d": "20260922",
-     "individual": -41466,
-     "foreign": 8219,
-     "institution": 33246,
-     "close": 9705
-    },
-    {
-     "d": "20260923",
-     "individual": -982,
-     "foreign": -5818,
-     "institution": 6793,
-     "close": 9890
-    },
-    {
-     "d": "20260928",
-     "individual": 60225,
-     "foreign": -12694,
-     "institution": -60303,
-     "close": 8965
-    },
-    {
-     "d": "20260929",
-     "individual": 33710,
-     "foreign": -63,
-     "institution": -35647,
-     "close": 8920
-    },
-    {
-     "d": "20260930",
-     "individual": 10384,
-     "foreign": 8457,
-     "institution": -15844,
-     "close": 9040
-    },
-    {
-     "d": "20261001",
-     "individual": -66767,
-     "foreign": 8683,
-     "institution": 69856,
-     "close": 9545
-    },
-    {
-     "d": "20261002",
-     "individual": -28474,
-     "foreign": -1190,
-     "institution": 29663,
-     "close": 9695
-    },
-    {
-     "d": "20261006",
-     "individual": 16282,
-     "foreign": -15643,
-     "institution": -39639,
-     "close": 8960
-    },
-    {
-     "d": "20261007",
-     "individual": 98834,
-     "foreign": -102,
-     "institution": -104910,
-     "close": 8470
-    },
-    {
-     "d": "20261008",
-     "individual": 62805,
-     "foreign": 13859,
-     "institution": -97457,
-     "close": 8085
-    },
-    {
-     "d": "20261012",
-     "individual": 109491,
-     "foreign": -12690,
-     "institution": -105769,
-     "close": 7320
-    },
-    {
-     "d": "20261013",
-     "individual": 391998,
-     "foreign": 17576,
-     "institution": -524395,
-     "close": 5840
-    },
-    {
-     "d": "20261014",
-     "individual": 57216,
-     "foreign": -3377,
-     "institution": -61836,
-     "close": 5700
-    },
-    {
-     "d": "20261015",
-     "individual": 434432,
-     "foreign": -17875,
-     "institution": -445029,
-     "close": 4405
-    },
-    {
-     "d": "20261016",
-     "individual": -15251,
-     "foreign": 13937,
-     "institution": 2452,
-     "close": 4460
-    },
-    {
-     "d": "20261019",
-     "individual": -21678,
-     "foreign": 3483,
-     "institution": 19324,
-     "close": 4495
-    },
-    {
-     "d": "20261020",
-     "individual": 26396,
-     "foreign": -15427,
-     "institution": -4667,
-     "close": 4075
-    },
-    {
-     "d": "20261021",
-     "individual": -41110,
-     "foreign": 9132,
-     "institution": 58288,
-     "close": 4590
-    },
-    {
-     "d": "20261022",
-     "individual": 52105,
-     "foreign": -11505,
-     "institution": -70669,
-     "close": 4095
-    },
-    {
-     "d": "20261023",
-     "individual": -24198,
-     "foreign": 17800,
-     "institution": 48485,
-     "close": 4425
-    },
-    {
-     "d": "20261026",
-     "individual": 22436,
-     "foreign": -17801,
-     "institution": -8575,
-     "close": 4420
-    },
-    {
-     "d": "20261027",
-     "individual": -7711,
-     "foreign": 6559,
-     "institution": -28944,
-     "close": 4880
-    },
-    {
-     "d": "20261028",
-     "individual": -161659,
-     "foreign": 9586,
-     "institution": 167758,
-     "close": 5935
-    },
-    {
-     "d": "20261029",
-     "individual": -439057,
-     "foreign": -15539,
-     "institution": 467802,
-     "close": 6205
-    },
-    {
-     "d": "20261030",
-     "individual": 59971,
-     "foreign": -3699,
-     "institution": -72672,
-     "close": 5360
-    },
-    {
-     "d": "20261102",
-     "individual": -16078,
-     "foreign": 1013,
-     "institution": 30161,
-     "close": 5770
-    },
-    {
-     "d": "20261103",
-     "individual": 42076,
-     "foreign": -93,
-     "institution": -76283,
-     "close": 5150
-    },
-    {
-     "d": "20261104",
-     "individual": 58948,
-     "foreign": -356,
-     "institution": -61450,
-     "close": 5155
-    },
-    {
-     "d": "20261105",
-     "individual": 285015,
-     "foreign": 8436,
-     "institution": -279398,
-     "close": 4185
-    },
-    {
-     "d": "20261106",
-     "individual": 169001,
-     "foreign": -400,
-     "institution": -148649,
-     "close": 3340
-    },
-    {
-     "d": "20261109",
-     "individual": -1058,
-     "foreign": -61,
-     "institution": 18995,
-     "close": 3330
-    },
-    {
-     "d": "20261110",
-     "individual": 9934,
-     "foreign": -3895,
-     "institution": -10383,
-     "close": 3790
-    },
-    {
-     "d": "20261111",
-     "individual": 34672,
-     "foreign": 2515,
-     "institution": -48888,
-     "close": 4175
-    },
-    {
-     "d": "20261112",
-     "individual": -66979,
-     "foreign": 358,
-     "institution": 68840,
-     "close": 4025
-    },
-    {
-     "d": "20261113",
-     "individual": 53933,
-     "foreign": 1408,
-     "institution": -57718,
-     "close": 3775
-    },
-    {
-     "d": "20261116",
-     "individual": 71376,
-     "foreign": -8056,
-     "institution": -41176,
-     "close": 3185
-    },
-    {
-     "d": "20261117",
-     "individual": 23275,
-     "foreign": -26,
-     "institution": -24656,
-     "close": 3060
-    },
-    {
-     "d": "20261118",
-     "individual": 16296,
-     "foreign": 176,
-     "institution": -23449,
-     "close": 3320
-    },
-    {
-     "d": "20261119",
-     "individual": -33455,
-     "foreign": 7736,
-     "institution": 336,
-     "close": 3540
-    },
-    {
-     "d": "20261120",
-     "individual": 69066,
-     "foreign": -7912,
-     "institution": -32009,
-     "close": 3135
-    },
-    {
-     "d": "20261123",
-     "individual": 212841,
-     "foreign": 3035,
-     "institution": -217647,
-     "close": 2955
-    },
-    {
-     "d": "20261124",
-     "individual": -148765,
-     "foreign": 40764,
-     "institution": 122939,
-     "close": 3365
-    },
-    {
-     "d": "20261125",
-     "individual": -10503,
-     "foreign": 85428,
-     "institution": -112059,
-     "close": 2630
-    },
-    {
-     "d": "20261126",
-     "individual": -52899,
-     "foreign": 11961,
-     "institution": 25561,
-     "close": 2720
-    },
-    {
-     "d": "20261127",
-     "individual": -81125,
-     "foreign": -23510,
-     "institution": 104233,
-     "close": 3110
-    },
-    {
-     "d": "20261130",
-     "individual": -411781,
-     "foreign": 50440,
-     "institution": 381861,
-     "close": 3735
-    },
-    {
-     "d": "20261201",
-     "individual": -23529,
-     "foreign": -67272,
-     "institution": 76237,
-     "close": 3975
-    },
-    {
-     "d": "20261202",
-     "individual": -51310,
-     "foreign": -14201,
-     "institution": 104325,
-     "close": 4160
-    },
-    {
-     "d": "20261203",
-     "individual": -82730,
-     "foreign": 1899,
-     "institution": 68520,
-     "close": 4465
-    },
-    {
-     "d": "20261204",
-     "individual": -62063,
-     "foreign": 96861,
-     "institution": -7211,
-     "close": 3910
-    },
-    {
-     "d": "20261207",
-     "individual": 28974,
-     "foreign": -20548,
-     "institution": -8067,
-     "close": 3780
-    },
-    {
-     "d": "20261208",
-     "individual": 17308,
-     "foreign": 6323,
-     "institution": -35234,
-     "close": 4025
-    },
-    {
-     "d": "20261209",
-     "individual": 59325,
-     "foreign": -18748,
-     "institution": -29988,
-     "close": 3745
-    },
-    {
-     "d": "20261210",
-     "individual": -24905,
-     "foreign": -560,
-     "institution": 12866,
-     "close": 3980
     },
     {
-     "d": "20261211",
-     "individual": 141937,
-     "foreign": -145689,
-     "institution": 3072,
-     "close": 3335
+     "d": "20261214",
+     "individual": -3323,
+     "foreign": 316,
+     "institution": 13208,
+     "close": 3535
     }
    ]
   },
@@ -10794,6 +10107,791 @@
      "foreign": 25691,
      "institution": 45438,
      "close": 14175
+    },
+    {
+     "d": "20261214",
+     "individual": 5264,
+     "foreign": -10623,
+     "institution": 5340,
+     "close": 14265
+    }
+   ]
+  },
+  {
+   "code": "0197W0",
+   "name": "SOL SK하이닉스단일종목레버리지",
+   "kind": "etf",
+   "group": "single_lev",
+   "series": [
+    {
+     "d": "20260706",
+     "individual": 115393,
+     "foreign": -44348,
+     "institution": -72657,
+     "close": 21105
+    },
+    {
+     "d": "20260707",
+     "individual": 236964,
+     "foreign": 9025,
+     "institution": -251637,
+     "close": 18555
+    },
+    {
+     "d": "20260708",
+     "individual": 81418,
+     "foreign": 80953,
+     "institution": -161369,
+     "close": 16380
+    },
+    {
+     "d": "20260709",
+     "individual": 625991,
+     "foreign": -83370,
+     "institution": -536933,
+     "close": 18305
+    },
+    {
+     "d": "20260710",
+     "individual": 52777,
+     "foreign": 37419,
+     "institution": -90097,
+     "close": 18200
+    },
+    {
+     "d": "20260713",
+     "individual": 1078688,
+     "foreign": -74848,
+     "institution": -1063346,
+     "close": 12465
+    },
+    {
+     "d": "20260714",
+     "individual": -179751,
+     "foreign": 130688,
+     "institution": 51261,
+     "close": 13340
+    },
+    {
+     "d": "20260715",
+     "individual": -1066099,
+     "foreign": 283136,
+     "institution": 798367,
+     "close": 15685
+    },
+    {
+     "d": "20260716",
+     "individual": 603971,
+     "foreign": -303979,
+     "institution": -328317,
+     "close": 12110
+    },
+    {
+     "d": "20260720",
+     "individual": 162703,
+     "foreign": -66787,
+     "institution": -129496,
+     "close": 11020
+    },
+    {
+     "d": "20260721",
+     "individual": -184593,
+     "foreign": 102472,
+     "institution": 79073,
+     "close": 11905
+    },
+    {
+     "d": "20260722",
+     "individual": -74907,
+     "foreign": -95811,
+     "institution": 229258,
+     "close": 11860
+    },
+    {
+     "d": "20260723",
+     "individual": -203488,
+     "foreign": 2715,
+     "institution": 186910,
+     "close": 12965
+    },
+    {
+     "d": "20260724",
+     "individual": 559541,
+     "foreign": -992,
+     "institution": -592350,
+     "close": 10815
+    },
+    {
+     "d": "20260727",
+     "individual": -86648,
+     "foreign": 8389,
+     "institution": 94475,
+     "close": 11540
+    },
+    {
+     "d": "20260728",
+     "individual": 1379140,
+     "foreign": -51430,
+     "institution": -1376173,
+     "close": 8210
+    },
+    {
+     "d": "20260729",
+     "individual": 1336923,
+     "foreign": -32947,
+     "institution": -1390040,
+     "close": 6600
+    },
+    {
+     "d": "20260730",
+     "individual": 28245,
+     "foreign": 36754,
+     "institution": -83436,
+     "close": 5790
+    },
+    {
+     "d": "20260731",
+     "individual": -1807206,
+     "foreign": 351220,
+     "institution": 1639549,
+     "close": 9260
+    },
+    {
+     "d": "20260803",
+     "individual": 8707,
+     "foreign": -2684,
+     "institution": -44399,
+     "close": 7690
+    },
+    {
+     "d": "20260804",
+     "individual": -16757,
+     "foreign": -13182,
+     "institution": -2728,
+     "close": 7865
+    },
+    {
+     "d": "20260805",
+     "individual": -110572,
+     "foreign": -43975,
+     "institution": 171917,
+     "close": 8660
+    },
+    {
+     "d": "20260806",
+     "individual": 166989,
+     "foreign": -69464,
+     "institution": -138185,
+     "close": 6910
+    },
+    {
+     "d": "20260807",
+     "individual": -53710,
+     "foreign": -44697,
+     "institution": 83111,
+     "close": 6195
+    },
+    {
+     "d": "20260810",
+     "individual": -29520,
+     "foreign": 14534,
+     "institution": 12923,
+     "close": 6145
+    },
+    {
+     "d": "20260811",
+     "individual": 3538,
+     "foreign": -84675,
+     "institution": 80288,
+     "close": 6210
+    },
+    {
+     "d": "20260812",
+     "individual": -137533,
+     "foreign": 48628,
+     "institution": 111696,
+     "close": 6890
+    },
+    {
+     "d": "20260813",
+     "individual": -199990,
+     "foreign": -30664,
+     "institution": 255088,
+     "close": 7710
+    },
+    {
+     "d": "20260814",
+     "individual": -81764,
+     "foreign": 38246,
+     "institution": 58230,
+     "close": 8200
+    },
+    {
+     "d": "20260818",
+     "individual": -154661,
+     "foreign": -48603,
+     "institution": 189344,
+     "close": 8280
+    },
+    {
+     "d": "20260819",
+     "individual": 135689,
+     "foreign": -52178,
+     "institution": -98313,
+     "close": 6740
+    },
+    {
+     "d": "20260820",
+     "individual": -186226,
+     "foreign": 11883,
+     "institution": 188689,
+     "close": 8425
+    },
+    {
+     "d": "20260821",
+     "individual": -77911,
+     "foreign": -56889,
+     "institution": 135641,
+     "close": 8890
+    },
+    {
+     "d": "20260824",
+     "individual": -1354,
+     "foreign": -51544,
+     "institution": 54955,
+     "close": 8240
+    },
+    {
+     "d": "20260825",
+     "individual": -65494,
+     "foreign": 2788,
+     "institution": 58279,
+     "close": 8360
+    },
+    {
+     "d": "20260826",
+     "individual": -62680,
+     "foreign": 21324,
+     "institution": 40027,
+     "close": 8440
+    },
+    {
+     "d": "20260827",
+     "individual": -47964,
+     "foreign": -22988,
+     "institution": 56587,
+     "close": 8800
+    },
+    {
+     "d": "20260828",
+     "individual": 14017,
+     "foreign": -12653,
+     "institution": -1748,
+     "close": 8015
+    },
+    {
+     "d": "20260831",
+     "individual": 2961,
+     "foreign": -1629,
+     "institution": 51,
+     "close": 8250
+    },
+    {
+     "d": "20260901",
+     "individual": -58416,
+     "foreign": 62227,
+     "institution": 11842,
+     "close": 8445
+    },
+    {
+     "d": "20260902",
+     "individual": 72832,
+     "foreign": 12508,
+     "institution": -95686,
+     "close": 7650
+    },
+    {
+     "d": "20260903",
+     "individual": -31905,
+     "foreign": -1443,
+     "institution": 32648,
+     "close": 7410
+    },
+    {
+     "d": "20260904",
+     "individual": -54028,
+     "foreign": 39871,
+     "institution": 25156,
+     "close": 7940
+    },
+    {
+     "d": "20260907",
+     "individual": -113593,
+     "foreign": 8643,
+     "institution": 103962,
+     "close": 9220
+    },
+    {
+     "d": "20260908",
+     "individual": -305323,
+     "foreign": -3599,
+     "institution": 307500,
+     "close": 9345
+    },
+    {
+     "d": "20260909",
+     "individual": -53741,
+     "foreign": 102759,
+     "institution": -58800,
+     "close": 10015
+    },
+    {
+     "d": "20260910",
+     "individual": -4379,
+     "foreign": -32832,
+     "institution": 18554,
+     "close": 9985
+    },
+    {
+     "d": "20260911",
+     "individual": 11106,
+     "foreign": -42499,
+     "institution": 31393,
+     "close": 9530
+    },
+    {
+     "d": "20260914",
+     "individual": 176289,
+     "foreign": -129174,
+     "institution": -31711,
+     "close": 8275
+    },
+    {
+     "d": "20260915",
+     "individual": 10185,
+     "foreign": -10562,
+     "institution": 377,
+     "close": 8190
+    },
+    {
+     "d": "20260916",
+     "individual": -98578,
+     "foreign": 8724,
+     "institution": 90180,
+     "close": 8895
+    },
+    {
+     "d": "20260917",
+     "individual": 8190,
+     "foreign": -13777,
+     "institution": -2228,
+     "close": 8780
+    },
+    {
+     "d": "20260918",
+     "individual": -127490,
+     "foreign": 17191,
+     "institution": 118298,
+     "close": 9865
+    },
+    {
+     "d": "20260921",
+     "individual": -1279,
+     "foreign": -12640,
+     "institution": 13919,
+     "close": 10000
+    },
+    {
+     "d": "20260922",
+     "individual": -41466,
+     "foreign": 8219,
+     "institution": 33246,
+     "close": 9705
+    },
+    {
+     "d": "20260923",
+     "individual": -982,
+     "foreign": -5818,
+     "institution": 6793,
+     "close": 9890
+    },
+    {
+     "d": "20260928",
+     "individual": 60225,
+     "foreign": -12694,
+     "institution": -60303,
+     "close": 8965
+    },
+    {
+     "d": "20260929",
+     "individual": 33710,
+     "foreign": -63,
+     "institution": -35647,
+     "close": 8920
+    },
+    {
+     "d": "20260930",
+     "individual": 10384,
+     "foreign": 8457,
+     "institution": -15844,
+     "close": 9040
+    },
+    {
+     "d": "20261001",
+     "individual": -66767,
+     "foreign": 8683,
+     "institution": 69856,
+     "close": 9545
+    },
+    {
+     "d": "20261002",
+     "individual": -28474,
+     "foreign": -1190,
+     "institution": 29663,
+     "close": 9695
+    },
+    {
+     "d": "20261006",
+     "individual": 16282,
+     "foreign": -15643,
+     "institution": -39639,
+     "close": 8960
+    },
+    {
+     "d": "20261007",
+     "individual": 98834,
+     "foreign": -102,
+     "institution": -104910,
+     "close": 8470
+    },
+    {
+     "d": "20261008",
+     "individual": 62805,
+     "foreign": 13859,
+     "institution": -97457,
+     "close": 8085
+    },
+    {
+     "d": "20261012",
+     "individual": 109491,
+     "foreign": -12690,
+     "institution": -105769,
+     "close": 7320
+    },
+    {
+     "d": "20261013",
+     "individual": 391998,
+     "foreign": 17576,
+     "institution": -524395,
+     "close": 5840
+    },
+    {
+     "d": "20261014",
+     "individual": 57216,
+     "foreign": -3377,
+     "institution": -61836,
+     "close": 5700
+    },
+    {
+     "d": "20261015",
+     "individual": 434432,
+     "foreign": -17875,
+     "institution": -445029,
+     "close": 4405
+    },
+    {
+     "d": "20261016",
+     "individual": -15251,
+     "foreign": 13937,
+     "institution": 2452,
+     "close": 4460
+    },
+    {
+     "d": "20261019",
+     "individual": -21678,
+     "foreign": 3483,
+     "institution": 19324,
+     "close": 4495
+    },
+    {
+     "d": "20261020",
+     "individual": 26396,
+     "foreign": -15427,
+     "institution": -4667,
+     "close": 4075
+    },
+    {
+     "d": "20261021",
+     "individual": -41110,
+     "foreign": 9132,
+     "institution": 58288,
+     "close": 4590
+    },
+    {
+     "d": "20261022",
+     "individual": 52105,
+     "foreign": -11505,
+     "institution": -70669,
+     "close": 4095
+    },
+    {
+     "d": "20261023",
+     "individual": -24198,
+     "foreign": 17800,
+     "institution": 48485,
+     "close": 4425
+    },
+    {
+     "d": "20261026",
+     "individual": 22436,
+     "foreign": -17801,
+     "institution": -8575,
+     "close": 4420
+    },
+    {
+     "d": "20261027",
+     "individual": -7711,
+     "foreign": 6559,
+     "institution": -28944,
+     "close": 4880
+    },
+    {
+     "d": "20261028",
+     "individual": -161659,
+     "foreign": 9586,
+     "institution": 167758,
+     "close": 5935
+    },
+    {
+     "d": "20261029",
+     "individual": -439057,
+     "foreign": -15539,
+     "institution": 467802,
+     "close": 6205
+    },
+    {
+     "d": "20261030",
+     "individual": 59971,
+     "foreign": -3699,
+     "institution": -72672,
+     "close": 5360
+    },
+    {
+     "d": "20261102",
+     "individual": -16078,
+     "foreign": 1013,
+     "institution": 30161,
+     "close": 5770
+    },
+    {
+     "d": "20261103",
+     "individual": 42076,
+     "foreign": -93,
+     "institution": -76283,
+     "close": 5150
+    },
+    {
+     "d": "20261104",
+     "individual": 58948,
+     "foreign": -356,
+     "institution": -61450,
+     "close": 5155
+    },
+    {
+     "d": "20261105",
+     "individual": 285015,
+     "foreign": 8436,
+     "institution": -279398,
+     "close": 4185
+    },
+    {
+     "d": "20261106",
+     "individual": 169001,
+     "foreign": -400,
+     "institution": -148649,
+     "close": 3340
+    },
+    {
+     "d": "20261109",
+     "individual": -1058,
+     "foreign": -61,
+     "institution": 18995,
+     "close": 3330
+    },
+    {
+     "d": "20261110",
+     "individual": 9934,
+     "foreign": -3895,
+     "institution": -10383,
+     "close": 3790
+    },
+    {
+     "d": "20261111",
+     "individual": 34672,
+     "foreign": 2515,
+     "institution": -48888,
+     "close": 4175
+    },
+    {
+     "d": "20261112",
+     "individual": -66979,
+     "foreign": 358,
+     "institution": 68840,
+     "close": 4025
+    },
+    {
+     "d": "20261113",
+     "individual": 53933,
+     "foreign": 1408,
+     "institution": -57718,
+     "close": 3775
+    },
+    {
+     "d": "20261116",
+     "individual": 71376,
+     "foreign": -8056,
+     "institution": -41176,
+     "close": 3185
+    },
+    {
+     "d": "20261117",
+     "individual": 23275,
+     "foreign": -26,
+     "institution": -24656,
+     "close": 3060
+    },
+    {
+     "d": "20261118",
+     "individual": 16296,
+     "foreign": 176,
+     "institution": -23449,
+     "close": 3320
+    },
+    {
+     "d": "20261119",
+     "individual": -33455,
+     "foreign": 7736,
+     "institution": 336,
+     "close": 3540
+    },
+    {
+     "d": "20261120",
+     "individual": 69066,
+     "foreign": -7912,
+     "institution": -32009,
+     "close": 3135
+    },
+    {
+     "d": "20261123",
+     "individual": 212841,
+     "foreign": 3035,
+     "institution": -217647,
+     "close": 2955
+    },
+    {
+     "d": "20261124",
+     "individual": -148765,
+     "foreign": 40764,
+     "institution": 122939,
+     "close": 3365
+    },
+    {
+     "d": "20261125",
+     "individual": -10503,
+     "foreign": 85428,
+     "institution": -112059,
+     "close": 2630
+    },
+    {
+     "d": "20261126",
+     "individual": -52899,
+     "foreign": 11961,
+     "institution": 25561,
+     "close": 2720
+    },
+    {
+     "d": "20261127",
+     "individual": -81125,
+     "foreign": -23510,
+     "institution": 104233,
+     "close": 3110
+    },
+    {
+     "d": "20261130",
+     "individual": -411781,
+     "foreign": 50440,
+     "institution": 381861,
+     "close": 3735
+    },
+    {
+     "d": "20261201",
+     "individual": -23529,
+     "foreign": -67272,
+     "institution": 76237,
+     "close": 3975
+    },
+    {
+     "d": "20261202",
+     "individual": -51310,
+     "foreign": -14201,
+     "institution": 104325,
+     "close": 4160
+    },
+    {
+     "d": "20261203",
+     "individual": -82730,
+     "foreign": 1899,
+     "institution": 68520,
+     "close": 4465
+    },
+    {
+     "d": "20261204",
+     "individual": -62063,
+     "foreign": 96861,
+     "institution": -7211,
+     "close": 3910
+    },
+    {
+     "d": "20261207",
+     "individual": 28974,
+     "foreign": -20548,
+     "institution": -8067,
+     "close": 3780
+    },
+    {
+     "d": "20261208",
+     "individual": 17308,
+     "foreign": 6323,
+     "institution": -35234,
+     "close": 4025
+    },
+    {
+     "d": "20261209",
+     "individual": 59325,
+     "foreign": -18748,
+     "institution": -29988,
+     "close": 3745
+    },
+    {
+     "d": "20261210",
+     "individual": -24905,
+     "foreign": -560,
+     "institution": 12866,
+     "close": 3980
+    },
+    {
+     "d": "20261211",
+     "individual": 141937,
+     "foreign": -145689,
+     "institution": 3072,
+     "close": 3335
+    },
+    {
+     "d": "20261214",
+     "individual": -113327,
+     "foreign": 59565,
+     "institution": 62771,
+     "close": 3480
     }
    ]
   },
@@ -11565,6 +11663,13 @@
      "foreign": -297,
      "institution": -34797,
      "close": 4490
+    },
+    {
+     "d": "20261214",
+     "individual": 17740,
+     "foreign": 0,
+     "institution": -17740,
+     "close": 4480
     }
    ]
   },
@@ -12336,6 +12441,13 @@
      "foreign": 0,
      "institution": -15271,
      "close": 3520
+    },
+    {
+     "d": "20261214",
+     "individual": -11210,
+     "foreign": 2928,
+     "institution": 8282,
+     "close": 3625
     }
    ]
   },
@@ -13107,6 +13219,13 @@
      "foreign": -30,
      "institution": 2523,
      "close": 4560
+    },
+    {
+     "d": "20261214",
+     "individual": 45625,
+     "foreign": 0,
+     "institution": -45635,
+     "close": 4540
     }
    ]
   },
@@ -13878,6 +13997,13 @@
      "foreign": -2637,
      "institution": -82179,
      "close": 3545
+    },
+    {
+     "d": "20261214",
+     "individual": -41318,
+     "foreign": 0,
+     "institution": 41318,
+     "close": 3685
     }
    ]
   },
@@ -14649,6 +14775,13 @@
      "foreign": -569,
      "institution": 4840,
      "close": 4595
+    },
+    {
+     "d": "20261214",
+     "individual": -1032,
+     "foreign": -11,
+     "institution": 1043,
+     "close": 4585
     }
    ]
   },
@@ -15420,6 +15553,13 @@
      "foreign": 0,
      "institution": -8552,
      "close": 4905
+    },
+    {
+     "d": "20261214",
+     "individual": -135,
+     "foreign": 0,
+     "institution": 135,
+     "close": 4930
     }
    ]
   },
@@ -16191,6 +16331,13 @@
      "foreign": 0,
      "institution": -27462,
      "close": 3315
+    },
+    {
+     "d": "20261214",
+     "individual": -25772,
+     "foreign": 0,
+     "institution": 25772,
+     "close": 3435
     }
    ]
   },
@@ -16962,6 +17109,13 @@
      "foreign": 0,
      "institution": -1976,
      "close": 4495
+    },
+    {
+     "d": "20261214",
+     "individual": -123,
+     "foreign": 0,
+     "institution": 123,
+     "close": 4460
     }
    ]
   }

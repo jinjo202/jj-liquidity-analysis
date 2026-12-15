@@ -2446,6 +2446,16 @@
      "closeHkd": 13.65,
      "notionalUsd": 3756827695.61,
      "deemedNavUsd": 1874909045.21
+    },
+    {
+     "d": "20261214",
+     "units": 1074000000,
+     "totalNavUsd": 1958390199.14,
+     "navPerUnitUsd": 1.8235,
+     "navPerUnitHkd": 14.2829,
+     "closeHkd": 14.23,
+     "notionalUsd": 4047853463.43,
+     "deemedNavUsd": 2016388444.39
     }
    ]
   },
@@ -4895,6 +4905,16 @@
      "closeHkd": 28.36,
      "notionalUsd": 574321399.8,
      "deemedNavUsd": 286632364.6
+    },
+    {
+     "d": "20261214",
+     "units": 79500000,
+     "totalNavUsd": 285184237.52,
+     "navPerUnitUsd": 3.5872,
+     "navPerUnitHkd": 28.0975,
+     "closeHkd": 28.34,
+     "notionalUsd": 571864757.12,
+     "deemedNavUsd": 284908171.9
     }
    ]
   },
@@ -7344,11 +7364,21 @@
      "closeHkd": 5.38,
      "notionalUsd": -53696124.05,
      "deemedNavUsd": 26884787.06
+    },
+    {
+     "d": "20261214",
+     "units": 38800000,
+     "totalNavUsd": 27011798.68,
+     "navPerUnitUsd": 0.6962,
+     "navPerUnitHkd": 5.4531,
+     "closeHkd": 5.39,
+     "notionalUsd": -54062453.86,
+     "deemedNavUsd": 27006801.85
     }
    ]
   }
  ],
- "updatedAt": "2026-12-14",
+ "updatedAt": "2026-12-15",
  "source": "website-api.csopasset.com/cmsApi/NAV/product (POST {productName}) + performanceView/LI/Performance/ChartData (과거 좌당 NAV, §23.7)",
  "note": "기준일(HstDateFormat)별 1행. 2026-08-02 이전 구간은 SDW 좌수 × ChartData 좌당 NAV 로 복원한 근사치다(navSrc:\"chart-api\"). CSOP 신고좌수 기준이 아니라 5~20% 어긋날 수 있다(§23.6~23.7).",
  "fx": [
@@ -8502,7 +8532,11 @@
   },
   {
    "d": "20261214",
-   "krw": 1327.6
+   "krw": 1325.5
+  },
+  {
+   "d": "20261215",
+   "krw": 1339.8
   }
  ]
 }
