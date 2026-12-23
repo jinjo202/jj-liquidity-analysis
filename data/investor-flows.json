@@ -821,6 +821,13 @@
      "foreign": -2427443,
      "institution": 277367,
      "close": 177600
+    },
+    {
+     "d": "20261223",
+     "individual": -2284593,
+     "foreign": 918557,
+     "institution": 1333235,
+     "close": 182300
     }
    ]
   },
@@ -1640,6 +1647,13 @@
      "foreign": -256614,
      "institution": -47233,
      "close": 1170000
+    },
+    {
+     "d": "20261223",
+     "individual": -225873,
+     "foreign": 88746,
+     "institution": 142955,
+     "close": 1187000
     }
    ]
   },
@@ -2460,6 +2474,13 @@
      "foreign": 670485,
      "institution": -921030,
      "close": 53600
+    },
+    {
+     "d": "20261223",
+     "individual": 1231310,
+     "foreign": -40380,
+     "institution": -1371555,
+     "close": 54310
     }
    ]
   },
@@ -3280,6 +3301,13 @@
      "foreign": -1351195,
      "institution": -6835860,
      "close": 4470
+    },
+    {
+     "d": "20261223",
+     "individual": 6356026,
+     "foreign": 235351,
+     "institution": -6284888,
+     "close": 4390
     }
    ]
   },
@@ -4100,6 +4128,13 @@
      "foreign": -1186167,
      "institution": -1141370,
      "close": 4045
+    },
+    {
+     "d": "20261223",
+     "individual": 172422,
+     "foreign": 2153206,
+     "institution": -1941531,
+     "close": 4035
     }
    ]
   },
@@ -4920,6 +4955,13 @@
      "foreign": 41352,
      "institution": -341082,
      "close": 4995
+    },
+    {
+     "d": "20261223",
+     "individual": 1135785,
+     "foreign": -792550,
+     "institution": -194236,
+     "close": 5085
     }
    ]
   },
@@ -5739,6 +5781,13 @@
      "individual": 1054712,
      "foreign": -380864,
      "institution": -1064624,
+     "close": 3435
+    },
+    {
+     "d": "20261223",
+     "individual": -182856,
+     "foreign": -185907,
+     "institution": 26332,
      "close": 3435
     }
    ]
@@ -6560,6 +6609,13 @@
      "foreign": 877293,
      "institution": -1182012,
      "close": 4535
+    },
+    {
+     "d": "20261223",
+     "individual": 35753,
+     "foreign": -112746,
+     "institution": 228942,
+     "close": 4610
     }
    ]
   },
@@ -7380,6 +7436,13 @@
      "foreign": -5288,
      "institution": -11883,
      "close": 54150
+    },
+    {
+     "d": "20261223",
+     "individual": -12586,
+     "foreign": 1620,
+     "institution": 13513,
+     "close": 54880
     }
    ]
   },
@@ -8200,6 +8263,13 @@
      "foreign": 75007,
      "institution": -393309,
      "close": 4960
+    },
+    {
+     "d": "20261223",
+     "individual": 299175,
+     "foreign": 143201,
+     "institution": -454228,
+     "close": 4860
     }
    ]
   },
@@ -9020,6 +9090,13 @@
      "foreign": 602791,
      "institution": 1976163,
      "close": 8085
+    },
+    {
+     "d": "20261223",
+     "individual": -478325,
+     "foreign": -265442,
+     "institution": 570813,
+     "close": 8100
     }
    ]
   },
@@ -9840,6 +9917,13 @@
      "foreign": -536,
      "institution": -1965,
      "close": 3505
+    },
+    {
+     "d": "20261223",
+     "individual": -1321,
+     "foreign": -553,
+     "institution": 1874,
+     "close": 3485
     }
    ]
   },
@@ -10660,6 +10744,13 @@
      "foreign": -7804,
      "institution": -68657,
      "close": 3410
+    },
+    {
+     "d": "20261223",
+     "individual": 55206,
+     "foreign": -10996,
+     "institution": -41386,
+     "close": 3400
     }
    ]
   },
@@ -11480,6 +11571,13 @@
      "foreign": -86,
      "institution": 18765,
      "close": 4595
+    },
+    {
+     "d": "20261223",
+     "individual": -6060,
+     "foreign": 0,
+     "institution": 6060,
+     "close": 4670
     }
    ]
   },
@@ -12300,6 +12398,13 @@
      "foreign": 23347,
      "institution": 10409,
      "close": 13565
+    },
+    {
+     "d": "20261223",
+     "individual": 16257,
+     "foreign": -10522,
+     "institution": -5362,
+     "close": 13275
     }
    ]
   },
@@ -13120,6 +13225,13 @@
      "foreign": -436,
      "institution": -14843,
      "close": 3555
+    },
+    {
+     "d": "20261223",
+     "individual": 4342,
+     "foreign": -4,
+     "institution": -1545,
+     "close": 3565
     }
    ]
   },
@@ -13940,6 +14052,13 @@
      "foreign": -1084,
      "institution": 4058,
      "close": 4685
+    },
+    {
+     "d": "20261223",
+     "individual": -62,
+     "foreign": -2981,
+     "institution": 5043,
+     "close": 4735
     }
    ]
   },
@@ -14760,6 +14879,13 @@
      "foreign": 10873,
      "institution": -58366,
      "close": 3555
+    },
+    {
+     "d": "20261223",
+     "individual": 11029,
+     "foreign": -10873,
+     "institution": -156,
+     "close": 3590
     }
    ]
   },
@@ -15580,6 +15706,13 @@
      "foreign": 0,
      "institution": -4317,
      "close": 4755
+    },
+    {
+     "d": "20261223",
+     "individual": -1733,
+     "foreign": 0,
+     "institution": 1733,
+     "close": 4800
     }
    ]
   },
@@ -16400,6 +16533,13 @@
      "foreign": 0,
      "institution": 1896,
      "close": 5020
+    },
+    {
+     "d": "20261223",
+     "individual": -3250,
+     "foreign": 0,
+     "institution": 3250,
+     "close": 5140
     }
    ]
   },
@@ -17220,6 +17360,13 @@
      "foreign": 100,
      "institution": -3871,
      "close": 3375
+    },
+    {
+     "d": "20261223",
+     "individual": 7707,
+     "foreign": 0,
+     "institution": -7707,
+     "close": 3365
     }
    ]
   },
@@ -18040,6 +18187,13 @@
      "foreign": 100,
      "institution": 5464,
      "close": 4590
+    },
+    {
+     "d": "20261223",
+     "individual": 2458,
+     "foreign": 0,
+     "institution": -2458,
+     "close": 4660
     }
    ]
   }

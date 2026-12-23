@@ -2,7 +2,7 @@
  "meta": {
   "lending": "FREESIS 대차거래추이 (STATSCU0100000140, tmpV72=종목코드). 잔고금액(백만원)은 교차검증용으로만 두고, 표시 금액은 주수 × 종가로 계산한다(§26).",
   "foreign": "네이버 시세 API siseJson (종가·외국인소진율). 외국인 보유주식수는 소스에 없어 지분율 × 상장주식수로 되살린다. KRX 정보데이터시스템은 로그인이 필요해 익명 수집은 안 된다.",
-  "fetchedAt": "2026-11-26",
+  "fetchedAt": "2026-12-23",
   "start": "20250101"
  },
  "stocks": [
@@ -4649,6 +4649,196 @@
      "close": 171500,
      "foreignShares": 2679934114,
      "foreignPct": 45.84
+    },
+    {
+     "d": "20261127",
+     "dealShares": 2126853,
+     "repayShares": 654727,
+     "balanceShares": 88617537,
+     "balanceMil": 15871401,
+     "close": 179500,
+     "foreignShares": 2684026509,
+     "foreignPct": 45.91
+    },
+    {
+     "d": "20261130",
+     "dealShares": 4977258,
+     "repayShares": 4851266,
+     "balanceShares": 88743529,
+     "balanceMil": 17012135,
+     "close": 191100,
+     "foreignShares": 2689288160,
+     "foreignPct": 46
+    },
+    {
+     "d": "20261201",
+     "dealShares": 164657,
+     "repayShares": 2318453,
+     "balanceShares": 86589733,
+     "balanceMil": 16729136,
+     "close": 194800,
+     "foreignShares": 2691626671,
+     "foreignPct": 46.04
+    },
+    {
+     "d": "20261202",
+     "dealShares": 278264,
+     "repayShares": 565292,
+     "balanceShares": 86302705,
+     "balanceMil": 16872179,
+     "close": 192000,
+     "foreignShares": 2692795927,
+     "foreignPct": 46.06
+    },
+    {
+     "d": "20261203",
+     "dealShares": 814570,
+     "repayShares": 2033337,
+     "balanceShares": 85083938,
+     "balanceMil": 17101872,
+     "close": 200000,
+     "foreignShares": 2692795927,
+     "foreignPct": 46.06
+    },
+    {
+     "d": "20261204",
+     "dealShares": 380649,
+     "repayShares": 2238335,
+     "balanceShares": 83226252,
+     "balanceMil": 15713116,
+     "close": 190900,
+     "foreignShares": 2690457415,
+     "foreignPct": 46.02
+    },
+    {
+     "d": "20261207",
+     "dealShares": 1987700,
+     "repayShares": 3180452,
+     "balanceShares": 82033500,
+     "balanceMil": 15217214,
+     "close": 186100,
+     "foreignShares": 2689288160,
+     "foreignPct": 46
+    },
+    {
+     "d": "20261208",
+     "dealShares": 2293544,
+     "repayShares": 1182435,
+     "balanceShares": 83144609,
+     "balanceMil": 15548042,
+     "close": 186200,
+     "foreignShares": 2688703532,
+     "foreignPct": 45.99
+    },
+    {
+     "d": "20261209",
+     "dealShares": 504177,
+     "repayShares": 518683,
+     "balanceShares": 83130103,
+     "balanceMil": 15162931,
+     "close": 182400,
+     "foreignShares": 2687534276,
+     "foreignPct": 45.97
+    },
+    {
+     "d": "20261210",
+     "dealShares": 1083034,
+     "repayShares": 2331716,
+     "balanceShares": 81881421,
+     "balanceMil": 15303638,
+     "close": 186700,
+     "foreignShares": 2688118904,
+     "foreignPct": 45.98
+    },
+    {
+     "d": "20261211",
+     "dealShares": 1415191,
+     "repayShares": 1300267,
+     "balanceShares": 81996345,
+     "balanceMil": 14423157,
+     "close": 179500,
+     "foreignShares": 2681103370,
+     "foreignPct": 45.86
+    },
+    {
+     "d": "20261214",
+     "dealShares": 3529439,
+     "repayShares": 2948058,
+     "balanceShares": 82577726,
+     "balanceMil": 14492391,
+     "close": 175200,
+     "foreignShares": 2674087835,
+     "foreignPct": 45.74
+    },
+    {
+     "d": "20261215",
+     "dealShares": 1882702,
+     "repayShares": 1656635,
+     "balanceShares": 82803793,
+     "balanceMil": 14217411,
+     "close": 172000,
+     "foreignShares": 2669410812,
+     "foreignPct": 45.66
+    },
+    {
+     "d": "20261216",
+     "dealShares": 1650352,
+     "repayShares": 1375499,
+     "balanceShares": 83078646,
+     "balanceMil": 14455684,
+     "close": 174800,
+     "foreignShares": 2668241557,
+     "foreignPct": 45.64
+    },
+    {
+     "d": "20261217",
+     "dealShares": 1387591,
+     "repayShares": 678755,
+     "balanceShares": 83787482,
+     "balanceMil": 14997959,
+     "close": 180800,
+     "foreignShares": 2666487673,
+     "foreignPct": 45.61
+    },
+    {
+     "d": "20261218",
+     "dealShares": 175270,
+     "repayShares": 1397763,
+     "balanceShares": 82564989,
+     "balanceMil": 14704825,
+     "close": 177800,
+     "foreignShares": 2666487673,
+     "foreignPct": 45.61
+    },
+    {
+     "d": "20261221",
+     "dealShares": 2284982,
+     "repayShares": 3112519,
+     "balanceShares": 81737452,
+     "balanceMil": 15170471,
+     "close": 186200,
+     "foreignShares": 2665318417,
+     "foreignPct": 45.59
+    },
+    {
+     "d": "20261222",
+     "dealShares": 525664,
+     "repayShares": 1012329,
+     "balanceShares": 81250787,
+     "balanceMil": 14535766,
+     "close": 177600,
+     "foreignShares": 2661810650,
+     "foreignPct": 45.53
+    },
+    {
+     "d": "20261223",
+     "dealShares": 1177175,
+     "repayShares": 1143949,
+     "balanceShares": 81284013,
+     "balanceMil": 14696150,
+     "close": 182300,
+     "foreignShares": 2661810650,
+     "foreignPct": 45.53
     }
    ]
   },
@@ -9293,8 +9483,198 @@
      "balanceShares": 15063469,
      "balanceMil": 15861833,
      "close": 1055000,
-     "foreignShares": 348098553,
-     "foreignPct": 49.25
+     "foreignShares": 347957193,
+     "foreignPct": 49.23
+    },
+    {
+     "d": "20261127",
+     "dealShares": 317484,
+     "repayShares": 515497,
+     "balanceShares": 14865456,
+     "balanceMil": 16500656,
+     "close": 1111000,
+     "foreignShares": 348381273,
+     "foreignPct": 49.29
+    },
+    {
+     "d": "20261130",
+     "dealShares": 791621,
+     "repayShares": 1208712,
+     "balanceShares": 14448365,
+     "balanceMil": 17872628,
+     "close": 1249000,
+     "foreignShares": 349724191,
+     "foreignPct": 49.48
+    },
+    {
+     "d": "20261201",
+     "dealShares": 792180,
+     "repayShares": 546024,
+     "balanceShares": 14694521,
+     "balanceMil": 18515096,
+     "close": 1286000,
+     "foreignShares": 350218951,
+     "foreignPct": 49.55
+    },
+    {
+     "d": "20261202",
+     "dealShares": 1492902,
+     "repayShares": 199228,
+     "balanceShares": 15988195,
+     "balanceMil": 20640760,
+     "close": 1265000,
+     "foreignShares": 350430990,
+     "foreignPct": 49.58
+    },
+    {
+     "d": "20261203",
+     "dealShares": 221608,
+     "repayShares": 383952,
+     "balanceShares": 15825851,
+     "balanceMil": 21159163,
+     "close": 1332000,
+     "foreignShares": 350501670,
+     "foreignPct": 49.59
+    },
+    {
+     "d": "20261204",
+     "dealShares": 95490,
+     "repayShares": 209236,
+     "balanceShares": 15712105,
+     "balanceMil": 19687268,
+     "close": 1268000,
+     "foreignShares": 349936231,
+     "foreignPct": 49.51
+    },
+    {
+     "d": "20261207",
+     "dealShares": 683942,
+     "repayShares": 481597,
+     "balanceShares": 15914450,
+     "balanceMil": 19638431,
+     "close": 1227000,
+     "foreignShares": 349794871,
+     "foreignPct": 49.49
+    },
+    {
+     "d": "20261208",
+     "dealShares": 450377,
+     "repayShares": 405396,
+     "balanceShares": 15959431,
+     "balanceMil": 20268477,
+     "close": 1261000,
+     "foreignShares": 349370792,
+     "foreignPct": 49.43
+    },
+    {
+     "d": "20261209",
+     "dealShares": 543231,
+     "repayShares": 72668,
+     "balanceShares": 16429994,
+     "balanceMil": 20192463,
+     "close": 1232000,
+     "foreignShares": 348734672,
+     "foreignPct": 49.34
+    },
+    {
+     "d": "20261210",
+     "dealShares": 132581,
+     "repayShares": 2085568,
+     "balanceShares": 14477007,
+     "balanceMil": 18356845,
+     "close": 1253000,
+     "foreignShares": 348381273,
+     "foreignPct": 49.29
+    },
+    {
+     "d": "20261211",
+     "dealShares": 182963,
+     "repayShares": 352624,
+     "balanceShares": 14307346,
+     "balanceMil": 16668058,
+     "close": 1194000,
+     "foreignShares": 347462434,
+     "foreignPct": 49.16
+    },
+    {
+     "d": "20261214",
+     "dealShares": 982740,
+     "repayShares": 660206,
+     "balanceShares": 14629880,
+     "balanceMil": 17424187,
+     "close": 1187000,
+     "foreignShares": 347674474,
+     "foreignPct": 49.19
+    },
+    {
+     "d": "20261215",
+     "dealShares": 404575,
+     "repayShares": 248621,
+     "balanceShares": 14785834,
+     "balanceMil": 17077638,
+     "close": 1150000,
+     "foreignShares": 346967675,
+     "foreignPct": 49.09
+    },
+    {
+     "d": "20261216",
+     "dealShares": 344032,
+     "repayShares": 451426,
+     "balanceShares": 14678440,
+     "balanceMil": 17261845,
+     "close": 1179000,
+     "foreignShares": 346614275,
+     "foreignPct": 49.04
+    },
+    {
+     "d": "20261217",
+     "dealShares": 195273,
+     "repayShares": 94641,
+     "balanceShares": 14779072,
+     "balanceMil": 18089584,
+     "close": 1245000,
+     "foreignShares": 346826315,
+     "foreignPct": 49.07
+    },
+    {
+     "d": "20261218",
+     "dealShares": 72941,
+     "repayShares": 215684,
+     "balanceShares": 14636329,
+     "balanceMil": 17929503,
+     "close": 1224000,
+     "foreignShares": 346755635,
+     "foreignPct": 49.06
+    },
+    {
+     "d": "20261221",
+     "dealShares": 276245,
+     "repayShares": 270636,
+     "balanceShares": 14641938,
+     "balanceMil": 18258497,
+     "close": 1247000,
+     "foreignShares": 346755635,
+     "foreignPct": 49.06
+    },
+    {
+     "d": "20261222",
+     "dealShares": 189489,
+     "repayShares": 921924,
+     "balanceShares": 13909503,
+     "balanceMil": 16441033,
+     "close": 1170000,
+     "foreignShares": 346472915,
+     "foreignPct": 49.02
+    },
+    {
+     "d": "20261223",
+     "dealShares": 314493,
+     "repayShares": 558064,
+     "balanceShares": 13665932,
+     "balanceMil": 16084802,
+     "close": 1187000,
+     "foreignShares": 346472915,
+     "foreignPct": 49.02
     }
    ]
   }
