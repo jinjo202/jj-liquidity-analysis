@@ -43,20 +43,17 @@ jobs:
           echo fetch > "$RUNNER_TEMP/stage"
           ERR=""
           node scripts/fetch-index.mjs   || ERR="$ERR index"
-          node scripts/fetch-kofia.mjs   || ERR="$ERR kofia"
-          if ! node scripts/fetch-lending.mjs 2>"$RUNNER_TEMP/lending.err"; then
-            ERR="$ERR lending"
-            DETAIL=$(grep -m1 '^LENDING_FAIL' "$RUNNER_TEMP/lending.err" | head -c 500 | tr -d '"')
-            [ -z "$DETAIL" ] && DETAIL=$(head -c 300 "$RUNNER_TEMP/lending.err" | tr '\n' ' ' | tr -d '"')
-            echo "LENDING_ERR=$DETAIL" >> "$GITHUB_ENV"
-            echo "대차거래 실패: $DETAIL"
-          fi
+          # ★ FREESIS 세 계열(kofia·lending·stock-flows)은 여기서 받지 않는다(§51).
+          #   2026-11 말부터 KOFIA 가 러너 주소의 접속을 막는다 — HTTP 오류가 아니라 TCP 연결이
+          #   안 선다(ConnectTimeoutError). 같은 요청이 한국 IP 에서는 39ms 에 붙는다.
+          #   맥미니(한국 IP)가 launchd 로 19:10·08:10 KST 에 받아 data/ 에 push 하고,
+          #   이 워크플로는 19:30·08:30 에 그걸 받아 분석·빌드한다.
+          #   여기서 계속 두드리면 매 실행 fetchErrors 가 차서 '진짜 고장'이 안 보인다 —
+          #   대신 아래 Analyze 가 데이터가 실제로 신선한지 검사한다(selfcheck 의 staleness).
           # PART 3. 실패해도 나머지는 갱신되어야 한다 — analyze 가 파일 없으면 건너뛴다.
           node scripts/fetch-etf.mjs || ERR="$ERR etf"
           # 홍콩 CSOP. 실패하면 어제 스냅샷이 그대로 남는다 — 그걸로 충분하다.
           node scripts/fetch-csop.mjs || ERR="$ERR csop"
-          # PART 2 보조. 종목별 대차잔고(FREESIS)와 외국인 지분율(네이버).
-          node scripts/fetch-stock-flows.mjs || ERR="$ERR stockflows"
           # 투자자별 순매수. 소스가 20거래일 창만 줘서 매일 받아야 히스토리가 이어진다(§27).
           node scripts/fetch-investor-flows.mjs || ERR="$ERR investorflows"
           # 해외 반도체 공매도. 거래량은 일별, 잔고는 월 2회다(§34).

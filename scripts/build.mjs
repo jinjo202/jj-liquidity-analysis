@@ -3317,6 +3317,30 @@ const creditThrough = A.daily?.freshness.find(x => x.label === '신용융자·�
 const splitLagDays = A.creditByMarket && creditThrough
   ? Math.round((ymdToDate(creditThrough) - ymdToDate(A.creditByMarket.splitThrough)) / 86400000)
   : null;
+// 소스가 죽어도 파이프라인은 옛 데이터로 계속 돈다 — 리포트만 보면 멀쩡해 보인다.
+// 실제로 FREESIS 가 막힌 4주 동안 아무 경고 없이 11/26 자 숫자를 싣고 있었다(§51).
+// 핵심 계열이 역일 7일 넘게 안 움직이면 맨 위에 띄운다. 공휴일 연휴로 5~6일은 정상이다.
+const staleBox = (() => {
+  const items = (A.daily?.freshness ?? [])
+    .filter(x => !x.live && x.date)                      // 장중값(네이버)은 기준이 아니다
+    // 분리 계열은 손으로 올리는 xlsx 라 늘 몇 달 늦다(§8·§45) — 전용 경고가 따로 있다.
+    // 여기 넣으면 배너가 상시 켜져 '고장났다'는 신호가 아니라 배경음이 된다.
+    .filter(x => !x.label.includes('분리'))
+    .map(x => {
+      const d = new Date(`${x.date.slice(0, 4)}-${x.date.slice(4, 6)}-${x.date.slice(6, 8)}`);
+      return { ...x, days: Math.max(0, Math.round((Date.now() - d) / 86400000)) };
+    })
+    .filter(x => x.days > 7)
+    .sort((a, b) => b.days - a.days);
+  if (!items.length) return '';
+  return `
+<div class="box warn">
+  <b>데이터가 갱신되지 않고 있다</b> — ${items.map(x => `${esc(x.label)} <b>${x.days}일째</b>(${dtFull(x.date)})`).join(', ')}.
+  아래 숫자는 그 날짜 기준이다. 소스가 막혔거나 수집이 멈춘 것이니
+  <code>status.json</code> 의 <code>fetchErrors</code>·<code>staleDays</code> 를 확인할 것(§51).
+</div>`;
+})();
+
 const splitBox = !A.meta.hasSplit ? `
 <div class="box warn">
   <b>유가증권/코스닥 분리 미적용</b> — 금투협은 신용거래융자를 전체·유가증권·코스닥으로 나눠 공표하지만,
@@ -3782,6 +3806,7 @@ ${cycleCss}
   </div>
 </header>
 
+${staleBox}
 ${splitBox}
 
 <div id="ic-bar" class="ic-bar" hidden></div>

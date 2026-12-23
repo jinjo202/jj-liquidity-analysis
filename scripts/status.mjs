@@ -30,6 +30,18 @@ const status = {
   fetchErrors: (process.env.FETCH_ERRORS ?? '').trim() || null,
   lendingError: (process.env.LENDING_ERR ?? '').trim().slice(0, 400) || null,
   dataThrough: Object.fromEntries((A.daily?.freshness ?? []).map(x => [x.label, x.date])),
+  // 계열별로 '며칠째 그대로인가'. 소스가 죽어도 파이프라인은 옛 데이터로 계속 돌기 때문에
+  // ranOn 만 보면 멀쩡해 보인다 — 실제로 FREESIS 가 막힌 4주 동안 그랬다(§51).
+  // 장중·휴장일을 감안해 역일 기준으로 센다. 7일을 넘으면 사람이 봐야 한다.
+  staleDays: (() => {
+    const today = new Date();
+    const out = {};
+    for (const x of A.daily?.freshness ?? []) {
+      const d = new Date(`${x.date.slice(0, 4)}-${x.date.slice(4, 6)}-${x.date.slice(6, 8)}`);
+      out[x.label] = Math.max(0, Math.round((today - d) / 86400000));
+    }
+    return out;
+  })(),
   lastSeriesDate: A.series.at(-1).d,
   reproMAE: Number(A.reproMAE.toFixed(4)),
   cycles: A.periods.map(p => p.key),
