@@ -4846,7 +4846,7 @@
      "repayShares": 3070632,
      "balanceShares": 78971964,
      "balanceMil": 14507150,
-     "close": 183800,
+     "close": 183900,
      "foreignShares": 2663564534,
      "foreignPct": 45.56
     }
@@ -9692,7 +9692,7 @@
      "repayShares": 152260,
      "balanceShares": 13733627,
      "balanceMil": 16178213,
-     "close": 1176000,
+     "close": 1175000,
      "foreignShares": 346614275,
      "foreignPct": 49.04
     }
