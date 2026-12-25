@@ -2,7 +2,7 @@
  "meta": {
   "source": "네이버 모바일 m.stock.naver.com/api/stock/{code}/trend (individualPureBuyQuant). 최근 20거래일만 오므로 매일 받아 누적한다(§27).",
   "unit": "순매수 수량(주). 금액이 아니라서 종목 간 직접 비교는 할 수 없다.",
-  "fetchedAt": "2026-12-24"
+  "fetchedAt": "2026-12-25"
  },
  "items": [
   {
@@ -828,6 +828,13 @@
      "foreign": 918557,
      "institution": 1333235,
      "close": 182300
+    },
+    {
+     "d": "20261224",
+     "individual": -2521430,
+     "foreign": -520470,
+     "institution": 3004961,
+     "close": 183900
     }
    ]
   },
@@ -1654,6 +1661,13 @@
      "foreign": 88746,
      "institution": 142955,
      "close": 1187000
+    },
+    {
+     "d": "20261224",
+     "individual": -255937,
+     "foreign": -125529,
+     "institution": 386821,
+     "close": 1175000
     }
    ]
   },
@@ -2481,6 +2495,13 @@
      "foreign": -40380,
      "institution": -1371555,
      "close": 54310
+    },
+    {
+     "d": "20261224",
+     "individual": 452215,
+     "foreign": 346935,
+     "institution": -754050,
+     "close": 55385
     }
    ]
   },
@@ -3308,6 +3329,13 @@
      "foreign": 235351,
      "institution": -6284888,
      "close": 4390
+    },
+    {
+     "d": "20261224",
+     "individual": 8373372,
+     "foreign": -1056218,
+     "institution": -7195326,
+     "close": 4345
     }
    ]
   },
@@ -4135,6 +4163,13 @@
      "foreign": 2153206,
      "institution": -1941531,
      "close": 4035
+    },
+    {
+     "d": "20261224",
+     "individual": -55831,
+     "foreign": 1309981,
+     "institution": -469176,
+     "close": 4020
     }
    ]
   },
@@ -4962,6 +4997,13 @@
      "foreign": -792550,
      "institution": -194236,
      "close": 5085
+    },
+    {
+     "d": "20261224",
+     "individual": -637801,
+     "foreign": 286139,
+     "institution": 324345,
+     "close": 5245
     }
    ]
   },
@@ -5789,6 +5831,13 @@
      "foreign": -185907,
      "institution": 26332,
      "close": 3435
+    },
+    {
+     "d": "20261224",
+     "individual": 163959,
+     "foreign": 337821,
+     "institution": -198538,
+     "close": 3440
     }
    ]
   },
@@ -6616,6 +6665,13 @@
      "foreign": -112746,
      "institution": 228942,
      "close": 4610
+    },
+    {
+     "d": "20261224",
+     "individual": -316578,
+     "foreign": 204941,
+     "institution": 339471,
+     "close": 4760
     }
    ]
   },
@@ -7443,6 +7499,13 @@
      "foreign": 1620,
      "institution": 13513,
      "close": 54880
+    },
+    {
+     "d": "20261224",
+     "individual": -4635,
+     "foreign": 4630,
+     "institution": -241,
+     "close": 55920
     }
    ]
   },
@@ -8270,6 +8333,13 @@
      "foreign": 143201,
      "institution": -454228,
      "close": 4860
+    },
+    {
+     "d": "20261224",
+     "individual": 156398,
+     "foreign": 501751,
+     "institution": -654649,
+     "close": 4810
     }
    ]
   },
@@ -9097,6 +9167,13 @@
      "foreign": -265442,
      "institution": 570813,
      "close": 8100
+    },
+    {
+     "d": "20261224",
+     "individual": -529197,
+     "foreign": 52528,
+     "institution": 906937,
+     "close": 8085
     }
    ]
   },
@@ -9924,6 +10001,13 @@
      "foreign": -553,
      "institution": 1874,
      "close": 3485
+    },
+    {
+     "d": "20261224",
+     "individual": 14772,
+     "foreign": 0,
+     "institution": -14772,
+     "close": 3495
     }
    ]
   },
@@ -10751,6 +10835,13 @@
      "foreign": 0,
      "institution": 6060,
      "close": 4670
+    },
+    {
+     "d": "20261224",
+     "individual": -3579,
+     "foreign": -106,
+     "institution": 3685,
+     "close": 4865
     }
    ]
   },
@@ -11577,6 +11668,13 @@
      "individual": 55206,
      "foreign": -10996,
      "institution": -41386,
+     "close": 3400
+    },
+    {
+     "d": "20261224",
+     "individual": 23748,
+     "foreign": 443,
+     "institution": -31689,
      "close": 3400
     }
    ]
@@ -12405,6 +12503,13 @@
      "foreign": -10522,
      "institution": -5362,
      "close": 13275
+    },
+    {
+     "d": "20261224",
+     "individual": 42552,
+     "foreign": -10573,
+     "institution": -33850,
+     "close": 12825
     }
    ]
   },
@@ -13232,6 +13337,13 @@
      "foreign": -4,
      "institution": -1545,
      "close": 3565
+    },
+    {
+     "d": "20261224",
+     "individual": -1050,
+     "foreign": -1114,
+     "institution": 2164,
+     "close": 3585
     }
    ]
   },
@@ -14059,6 +14171,13 @@
      "foreign": -2981,
      "institution": 5043,
      "close": 4735
+    },
+    {
+     "d": "20261224",
+     "individual": 5041,
+     "foreign": -449,
+     "institution": -4592,
+     "close": 4925
     }
    ]
   },
@@ -14886,6 +15005,13 @@
      "foreign": -10873,
      "institution": -156,
      "close": 3590
+    },
+    {
+     "d": "20261224",
+     "individual": -3254,
+     "foreign": 0,
+     "institution": 3254,
+     "close": 3610
     }
    ]
   },
@@ -15713,6 +15839,13 @@
      "foreign": 0,
      "institution": 1733,
      "close": 4800
+    },
+    {
+     "d": "20261224",
+     "individual": -2012,
+     "foreign": 0,
+     "institution": 2012,
+     "close": 5005
     }
    ]
   },
@@ -16540,6 +16673,13 @@
      "foreign": 0,
      "institution": 3250,
      "close": 5140
+    },
+    {
+     "d": "20261224",
+     "individual": -1089,
+     "foreign": 0,
+     "institution": 1089,
+     "close": 5370
     }
    ]
   },
@@ -17367,6 +17507,13 @@
      "foreign": 0,
      "institution": -7707,
      "close": 3365
+    },
+    {
+     "d": "20261224",
+     "individual": 7286,
+     "foreign": 0,
+     "institution": -7301,
+     "close": 3375
     }
    ]
   },
@@ -18194,6 +18341,13 @@
      "foreign": 0,
      "institution": -2458,
      "close": 4660
+    },
+    {
+     "d": "20261224",
+     "individual": -3305,
+     "foreign": 0,
+     "institution": 3305,
+     "close": 4875
     }
    ]
   }

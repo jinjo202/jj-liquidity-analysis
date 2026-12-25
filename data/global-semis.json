@@ -115,7 +115,7 @@
     "lev": -3
    }
   ],
-  "fetchedAt": "2026-12-24"
+  "fetchedAt": "2026-12-25"
  },
  "shortVolume": [
   {
@@ -13204,6 +13204,109 @@
     "totalVol": 2716810.31837,
     "shortPct": 63.899860768438465
    }
+  },
+  {
+   "d": "20261224",
+   "AMD": {
+    "shortVol": 2475158.846211,
+    "totalVol": 4948192.815755,
+    "shortPct": 50.0214712395628
+   },
+   "ARM": {
+    "shortVol": 699404.777866,
+    "totalVol": 1063300.0843,
+    "shortPct": 65.7768007538942
+   },
+   "ASML": {
+    "shortVol": 86269.017129,
+    "totalVol": 337751.148687,
+    "shortPct": 25.54218319149139
+   },
+   "AVGO": {
+    "shortVol": 1757364.380934,
+    "totalVol": 4511718.662498,
+    "shortPct": 38.95110738046333
+   },
+   "DRAM": {
+    "shortVol": 1924713.538504,
+    "totalVol": 3722117.213709,
+    "shortPct": 51.7101807383994
+   },
+   "INTC": {
+    "shortVol": 6329195.290144,
+    "totalVol": 20710444.052168,
+    "shortPct": 30.560403602169266
+   },
+   "MU": {
+    "shortVol": 3379299.671089,
+    "totalVol": 8727614.761776,
+    "shortPct": 38.71962458619495
+   },
+   "NVDA": {
+    "shortVol": 20728676.429649,
+    "totalVol": 58662956.897039,
+    "shortPct": 35.33520559836504
+   },
+   "QCOM": {
+    "shortVol": 423123.668601,
+    "totalVol": 1259859.208619,
+    "shortPct": 33.584996300087276
+   },
+   "RAM": {
+    "shortVol": 1413511.699997,
+    "totalVol": 3256339.481301,
+    "shortPct": 43.407995637858434
+   },
+   "RAML": {
+    "shortVol": 1584,
+    "totalVol": 3359.4188,
+    "shortPct": 47.15101314548814
+   },
+   "SMH": {
+    "shortVol": 1281645.958527,
+    "totalVol": 1947376.213996,
+    "shortPct": 65.81398855114251
+   },
+   "SNDK": {
+    "shortVol": 11745619.858536,
+    "totalVol": 26403176.154096,
+    "shortPct": 44.48563229660484
+   },
+   "SOXL": {
+    "shortVol": 22843096.764749,
+    "totalVol": 46505303.729009,
+    "shortPct": 49.119336791902235
+   },
+   "SOXS": {
+    "shortVol": 3125324.913783,
+    "totalVol": 20348032.095858,
+    "shortPct": 15.359347277711361
+   },
+   "SOXX": {
+    "shortVol": 750709.907102,
+    "totalVol": 3597875.83243,
+    "shortPct": 20.865364511342005
+   },
+   "STX": {
+    "shortVol": 541552.365932,
+    "totalVol": 1010671.527067,
+    "shortPct": 53.58341967974517
+   },
+   "TSM": {
+    "shortVol": 453879.450527,
+    "totalVol": 1817700.840935,
+    "shortPct": 24.96997527346308
+   },
+   "TXN": {
+    "shortVol": 251688.177132,
+    "totalVol": 1039083.850653,
+    "shortPct": 24.222123842443473
+   },
+   "WDC": {
+    "shortVol": 1225174.108487,
+    "totalVol": 2007705.380155,
+    "shortPct": 61.02360040457796
+   }
   }
  ],
  "shortInterest": [
@@ -15386,6 +15489,171 @@
      "avgDailyVol": 7779346,
      "daysToCover": 1.56,
      "changePct": -33.75
+    }
+   ]
+  },
+  {
+   "settlementDate": "2026-12-15",
+   "items": [
+    {
+     "s": "AMD",
+     "shortQty": 41422282,
+     "prevQty": 45076565,
+     "avgDailyVol": 25028620,
+     "daysToCover": 1.65,
+     "changePct": -8.11
+    },
+    {
+     "s": "ARM",
+     "shortQty": 22669028,
+     "prevQty": 19308873,
+     "avgDailyVol": 5224557,
+     "daysToCover": 4.34,
+     "changePct": 17.4
+    },
+    {
+     "s": "ASML",
+     "shortQty": 2920091,
+     "prevQty": 2122507,
+     "avgDailyVol": 1736713,
+     "daysToCover": 1.68,
+     "changePct": 37.58
+    },
+    {
+     "s": "AVGO",
+     "shortQty": 63680572,
+     "prevQty": 60409816,
+     "avgDailyVol": 32056229,
+     "daysToCover": 1.99,
+     "changePct": 5.41
+    },
+    {
+     "s": "DRAM",
+     "shortQty": 24522137,
+     "prevQty": 27337041,
+     "avgDailyVol": 36327801,
+     "daysToCover": 1,
+     "changePct": -10.3
+    },
+    {
+     "s": "INTC",
+     "shortQty": 187186120,
+     "prevQty": 179277408,
+     "avgDailyVol": 89409429,
+     "daysToCover": 2.09,
+     "changePct": 4.41
+    },
+    {
+     "s": "MU",
+     "shortQty": 26195695,
+     "prevQty": 24407771,
+     "avgDailyVol": 37740746,
+     "daysToCover": 1,
+     "changePct": 7.33
+    },
+    {
+     "s": "NVDA",
+     "shortQty": 368321563,
+     "prevQty": 333748482,
+     "avgDailyVol": 262574395,
+     "daysToCover": 1.4,
+     "changePct": 10.36
+    },
+    {
+     "s": "QCOM",
+     "shortQty": 40413256,
+     "prevQty": 34946254,
+     "avgDailyVol": 8751263,
+     "daysToCover": 4.62,
+     "changePct": 15.64
+    },
+    {
+     "s": "RAM",
+     "shortQty": 13556854,
+     "prevQty": 12551584,
+     "avgDailyVol": 18562984,
+     "daysToCover": 1,
+     "changePct": 8.01
+    },
+    {
+     "s": "RAML",
+     "shortQty": 8352,
+     "prevQty": 14895,
+     "avgDailyVol": 41838,
+     "daysToCover": 1,
+     "changePct": -43.93
+    },
+    {
+     "s": "SMH",
+     "shortQty": 16694330,
+     "prevQty": 15171919,
+     "avgDailyVol": 9098897,
+     "daysToCover": 1.83,
+     "changePct": 10.03
+    },
+    {
+     "s": "SNDK",
+     "shortQty": 57670627,
+     "prevQty": 58099017,
+     "avgDailyVol": 113778111,
+     "daysToCover": 1,
+     "changePct": -0.74
+    },
+    {
+     "s": "SOXL",
+     "shortQty": 73372750,
+     "prevQty": 50160736,
+     "avgDailyVol": 277528829,
+     "daysToCover": 1,
+     "changePct": 46.28
+    },
+    {
+     "s": "SOXS",
+     "shortQty": 11074929,
+     "prevQty": 10030418,
+     "avgDailyVol": 109622825,
+     "daysToCover": 1,
+     "changePct": 10.41
+    },
+    {
+     "s": "SOXX",
+     "shortQty": 78290540,
+     "prevQty": 75560384,
+     "avgDailyVol": 37455909,
+     "daysToCover": 2.09,
+     "changePct": 3.61
+    },
+    {
+     "s": "STX",
+     "shortQty": 5705370,
+     "prevQty": 7827210,
+     "avgDailyVol": 3500839,
+     "daysToCover": 1.63,
+     "changePct": -27.11
+    },
+    {
+     "s": "TSM",
+     "shortQty": 32410950,
+     "prevQty": 32411038,
+     "avgDailyVol": 13952161,
+     "daysToCover": 2.32,
+     "changePct": null
+    },
+    {
+     "s": "TXN",
+     "shortQty": 23169470,
+     "prevQty": 24414574,
+     "avgDailyVol": 6333571,
+     "daysToCover": 3.66,
+     "changePct": -5.1
+    },
+    {
+     "s": "WDC",
+     "shortQty": 10193836,
+     "prevQty": 12105870,
+     "avgDailyVol": 5194120,
+     "daysToCover": 1.96,
+     "changePct": -15.79
     }
    ]
   }
