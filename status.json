@@ -1,9 +1,9 @@
 {
   "ranOn": "2026-12-25",
   "ranBy": "github-actions",
-  "runUrl": "https://github.com/jinjo202/jj-liquidity-analysis/actions/runs/51715739107",
-  "failedStage": null,
-  "selfcheck": "passed",
+  "runUrl": "https://github.com/jinjo202/jj-liquidity-analysis/actions/runs/51820570942",
+  "failedStage": "selfcheck",
+  "selfcheck": "not reached",
   "fetchErrors": null,
   "lendingError": null,
   "dataThrough": {
@@ -14,11 +14,11 @@
     "지수 장중(네이버)": "20261224"
   },
   "staleDays": {
-    "지수·거래대금": 1,
-    "신용융자·예탁금": 2,
-    "신용융자 분리(유가증권/코스닥)": 149,
-    "대차잔고": 1,
-    "지수 장중(네이버)": 1
+    "지수·거래대금": 2,
+    "신용융자·예탁금": 3,
+    "신용융자 분리(유가증권/코스닥)": 150,
+    "대차잔고": 2,
+    "지수 장중(네이버)": 2
   },
   "lastSeriesDate": "20261224",
   "reproMAE": 0.0512,
