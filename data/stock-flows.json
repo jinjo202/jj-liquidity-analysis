@@ -2,7 +2,7 @@
  "meta": {
   "lending": "FREESIS 대차거래추이 (STATSCU0100000140, tmpV72=종목코드). 잔고금액(백만원)은 교차검증용으로만 두고, 표시 금액은 주수 × 종가로 계산한다(§26).",
   "foreign": "네이버 시세 API siseJson (종가·외국인소진율). 외국인 보유주식수는 소스에 없어 지분율 × 상장주식수로 되살린다. KRX 정보데이터시스템은 로그인이 필요해 익명 수집은 안 된다.",
-  "fetchedAt": "2026-12-28",
+  "fetchedAt": "2026-12-29",
   "start": "20250101"
  },
  "stocks": [
@@ -4857,8 +4857,18 @@
      "balanceShares": 75205513,
      "balanceMil": 13439225,
      "close": 179100,
-     "foreignShares": 2662979906,
-     "foreignPct": 45.55
+     "foreignShares": 2662395278,
+     "foreignPct": 45.54
+    },
+    {
+     "d": "20261229",
+     "dealShares": 2219166,
+     "repayShares": 2684315,
+     "balanceShares": 74740364,
+     "balanceMil": 13535480,
+     "close": 180100,
+     "foreignShares": 2662395278,
+     "foreignPct": 45.54
     }
    ]
   },
@@ -9713,8 +9723,18 @@
      "balanceShares": 13628997,
      "balanceMil": 15455283,
      "close": 1119000,
-     "foreignShares": 346543595,
-     "foreignPct": 49.03
+     "foreignShares": 347038355,
+     "foreignPct": 49.1
+    },
+    {
+     "d": "20261229",
+     "dealShares": 536675,
+     "repayShares": 328275,
+     "balanceShares": 13837397,
+     "balanceMil": 16009868,
+     "close": 1156000,
+     "foreignShares": 347038355,
+     "foreignPct": 49.1
     }
    ]
   }
