@@ -8,7 +8,7 @@
    "futures": "억원"
   },
   "note": "선물은 2026-09-16 부터 금액(억원)이다 — 옛 소스(계약 수)가 죽어 단위가 바뀌었다. 옛 계약 기록은 futuresLegacyContracts 에 있고 금액 계열과 섞지 않는다(§50).",
-  "fetchedAt": "2026-12-29"
+  "fetchedAt": "2026-12-30"
  },
  "futuresLegacyContracts": [
   {
@@ -4849,6 +4849,12 @@
    "indiv": 6441,
    "foreign": -2480,
    "inst": -3844
+  },
+  {
+   "d": "20261230",
+   "indiv": 7991,
+   "foreign": -2679,
+   "inst": -5311
   }
  ],
  "kosdaq": [
@@ -7518,6 +7524,12 @@
    "indiv": -1051,
    "foreign": 1412,
    "inst": -98
+  },
+  {
+   "d": "20261230",
+   "indiv": -984,
+   "foreign": 48,
+   "inst": 745
   }
  ],
  "futures": [
@@ -7982,6 +7994,12 @@
    "indiv": -727,
    "foreign": 7379,
    "inst": -6508
+  },
+  {
+   "d": "20261230",
+   "indiv": 211,
+   "foreign": -6362,
+   "inst": 6041
   }
  ]
 }
