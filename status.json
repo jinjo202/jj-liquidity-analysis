@@ -1,9 +1,9 @@
 {
-  "ranOn": "2026-12-31",
+  "ranOn": "2027-01-01",
   "ranBy": "github-actions",
-  "runUrl": "https://github.com/jinjo202/jj-liquidity-analysis/actions/runs/53012800386",
-  "failedStage": null,
-  "selfcheck": "passed",
+  "runUrl": "https://github.com/jinjo202/jj-liquidity-analysis/actions/runs/53085028112",
+  "failedStage": "selfcheck",
+  "selfcheck": "not reached",
   "fetchErrors": null,
   "lendingError": null,
   "dataThrough": {
